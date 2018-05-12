@@ -1,6 +1,6 @@
 # NOKOlino
 
-Stand: 12.05.2018: [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)   
+Stand: 12.05.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)   
 Das neue Wiki für NOKOlino 2, dem NOKOlino aus **gedruckten Platinen**, ist fertig. Wer Handarbeit vorzieht, sollte zum alten [NOKOlino](https://github.com/NikolaiRadke/NOKOlino) wechseln.  
 
 **Hey Du! Komm mal her!**  
