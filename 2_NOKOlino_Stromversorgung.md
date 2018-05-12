@@ -8,3 +8,12 @@ Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der S
 
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino_2/schalter.png)  
 
+Die **Schalterkabel** werden nun an den mittleren und einen der äußeren Pins gelötet, je nach Belieben. Anschließend werden noch **USB+** und **USB-** angelötet. Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
+  
+Nun kann NOKOlino gut getestet werden. Ein handelsübliches Micro-USB-Netzteil anschließen und einschalten.  
+  
+## Akku
+
+Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden.  
+  
+![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_anschluss.png)  
