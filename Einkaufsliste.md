@@ -24,7 +24,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
 **1** Dünner Filz - um das Innenleben einzuwickeln   
 **1** Filzstoff weiß (Augen, Zähne)  
 **1** Filzstoff farbig (Nase)  
-**1** Rolle Sticktwist (Mund, Nase, Augen)
+**1** Rolle Sticktwist (Mund, Nase, Augen)  
 **1** Packung Füllwatte  
 **1** Rolle Nähgarn  
 
