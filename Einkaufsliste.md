@@ -1,6 +1,6 @@
 # Einkaufsliste  
 
-Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/master/schematics/NOKOlino_Einkaufsliste.pdf).
+Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/schematics/NOKOlino_Einkaufsliste.pdf).
 
 ### Technik
   
