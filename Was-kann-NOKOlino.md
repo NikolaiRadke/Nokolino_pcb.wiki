@@ -13,12 +13,12 @@ Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingesch
   
 **Bauchtaste**  
   
-![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino/nokolino_bauch.png)  
+![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino_2/nokolino_bauch.png)  
 Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig. Diese Taste besteht eigenlich aus vier Einzeltastern, die zusammen eine große Schaltfläche ergeben. Kann man nicht verfehlen.    
   
 **USB-Anschluss und Ein-/Ausschalter**  
   
-![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino/nokolino_usb.png)  
+![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino_2/nokolino_usb.png)  
 Über zwei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will.  
 
 ### Was kann man also mit ihm machen??
