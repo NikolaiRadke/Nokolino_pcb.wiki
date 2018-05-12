@@ -20,4 +20,4 @@ Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am
 
 Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
   
-Es geht zu [Teil 3: Abschließende Arbeiten](https://github.com/NikolaiRadke/NOKOlino/wiki/3_Abschliessende_Arbeiten)  
+Es geht zu [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
