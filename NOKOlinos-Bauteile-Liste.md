@@ -11,12 +11,16 @@
   
 ### NOKOlino  
   
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine
-**1** Platine 160x100mm, unbedruckt für zwei 6,2x5,9-Platinen  
+**1** Hauptplatine  
+**1** Obere Platine  
 **1** IC-Sockel, 8-pohlig für den ATtiny  
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
 **4** Taster mit langen Tasten   
 **4** Tastkappen  
+**4** M2-Senkkopf-Schrauben, 10mm  
+**4** M2 Muttern  
+**1** kleiner Kabelbinder  
+
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
 (**ACHTUNG:** Das Lademodul stimmt nicht!)  
