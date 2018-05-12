@@ -5,23 +5,18 @@ All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Plati
 ## Innenleben   
     
 Für den Zusammenbau werden folgende Dinge benötigt:  
-* **2** M2-Senkkopf-Schrauben mit Muttern, 10mm  
-* **1** kleine Klebeschelle (Oder ein weiter Kabelbinder)  
-* **2** kurze Kabelbinder  
 * Montageband  
-* Klebstoff (z.B. UHU endfest 300)  
-* Isolierband  
+* Klebstoff (z.B. UHU endfest 300)   
 * Etwas Schleifpapier  
-* Optional: Schaumgummi 6,2x5,9cm, ca. 1cm dick  
-* Optional: Doppelseitiges Klebeband
-
+* Optional: Schrumpfschlauch oder Isolierband  
+  
 ## Material zum Nähen   
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material.png)
 
 * Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein 
 * Dünner Filz - um das Innenleben einzuwickeln   
 * Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll  
-* Sticktwist - für NOKOlinos Mund  
+* Sticktwist - für NOKOlinos Mund und um Augen und Nasen anzunähen    
 * Passendes Nähgarn - um NOKOlinio zusammenzunähen  
 * Füllwatte - um NOKO in seine sportliche oder adipöse Form zu bringen  
 
