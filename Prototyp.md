@@ -14,7 +14,7 @@ Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. 
 
 ### JQ6500-16p  
 
-Das MP3-Modul wird nun mit dem ATTiny verbunden. Im Wesentlichen sind das zwei Leitungen: **Busy**, um festzustellen, ob gerade eine MP3 abgespielt wird, damit fällt NOKOlino sich nicht selbst ins Wort, und **RX**, worüber die Steuersignale vom ATTiny an das Modul gesendet werden:  
+Das MP3-Modul wird nun mit dem ATtiny verbunden. Im Wesentlichen sind das zwei Leitungen: **Busy**, um festzustellen, ob gerade eine MP3 abgespielt wird, damit fällt NOKOlino sich nicht selbst ins Wort, und **RX**, worüber die Steuersignale vom ATtiny an das Modul gesendet werden:  
 
 * **Busy** (Pin 8) an **A2** (Pin 3)
 * **RX** (Pin 10) an **D1** (Pin 7)  
@@ -40,7 +40,7 @@ Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spann
 
 ### Testen
   
-Spricht NOKOlino, wenn die Taste gedrückt wird? Dann sieht es gut aus. Wird die Taste dauerhaft gedrückt, so sollte NOKOlino auch ununterbrochen quatschen. Ist dem nicht so, so sollte, wie bei [Der ATTiny](Attiny) beschrieben, *maxInput* in Zeile **49** auf 50 oder höher gesetzt werden. Soll es nicht beim Breadboard bleiben, nicht vergessen, den Wert wieder auf 1 herab zu setzen.  
+Spricht NOKOlino, wenn die Taste gedrückt wird? Dann sieht es gut aus. Wird die Taste dauerhaft gedrückt, so sollte NOKOlino auch ununterbrochen quatschen. Ist dem nicht so, so sollte, wie bei [Der ATtiny](Attiny) beschrieben, *maxInput* in Zeile **49** auf 50 oder höher gesetzt werden. Soll es nicht beim Breadboard bleiben, nicht vergessen, den Wert wieder auf 1 herab zu setzen.  
   
 ## Fertig  
 
