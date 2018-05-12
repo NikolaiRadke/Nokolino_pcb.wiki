@@ -34,7 +34,7 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 
 ### Und natürlich...  
   
-- Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
+- Schaltlitze in diversen Farben, 0,22mm²  
 - Netzteil, 5V 1A mit Micro-USB-Kabel.
   
 
