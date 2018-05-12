@@ -36,7 +36,7 @@ Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und
   
 ### Lademodul TP4056-Protect  
 
-![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul2.png)  
+![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul.png)  
   
 Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
