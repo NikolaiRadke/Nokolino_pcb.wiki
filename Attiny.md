@@ -28,7 +28,7 @@ Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereite
 
 Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den **Elko** nicht vergessen: 
   
-![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine_4.png)  
+![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino_2/attiny_steckplatine.png)  
 
 **Hinweis für den Arduino Mega**  
 Bei den großen Brüdern gilt eine andere Pinbelegung:
