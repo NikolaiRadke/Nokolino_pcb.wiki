@@ -7,7 +7,7 @@
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
-[Der ATTiny](Attiny)  
+[Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
 [Bauanleitung Technik](NOKOlino_Technik)  
