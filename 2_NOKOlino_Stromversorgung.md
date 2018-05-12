@@ -2,7 +2,7 @@
   
 NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Ein Step-Up, wie bei NOKO braucht NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
 
-## USB-Port und Schalter  
+### USB-Port und Schalter  
 
 Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Mit gutem Zwei-Komponentenkleber hält das für immer, braucht aber auch 12 Stunden zum Aushärten. Mit schnellklebendem Zwei-Komponentenkleber dauert das ganze nur 20 Minuten, hält aber ähnlich gut. Eine Frage der verfügbaren Zeit. Aufpassen, dass kein Klebstoff in den Port und in den Schalter kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken. Beim Fixieren für die Wartezeit darauf achten, dass der Schalter nicht gequetscht wird.    
 
@@ -10,10 +10,14 @@ Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der S
 
 Die **Schalterkabel** werden nun an den mittleren und einen der äußeren Pins gelötet, je nach Belieben. Anschließend werden noch **USB+** und **USB-** angelötet. Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
   
-Nun kann NOKOlino gut getestet werden. Ein handelsübliches Micro-USB-Netzteil anschließen und einschalten.  
-  
-## Akku
+### Akku
 
 Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden.  
   
 ![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_anschluss.png)  
+
+### Und weiter
+
+Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
+  
+Es geht zu [Teil 3: Abschließende Arbeiten](https://github.com/NikolaiRadke/NOKOlino/wiki/3_Abschliessende_Arbeiten)  
