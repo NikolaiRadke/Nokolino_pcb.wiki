@@ -16,3 +16,8 @@ Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch di
 ![NOKOlino Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen.png)  
 
  Anschließend werden auf der Rückseite die Lötpins mit einem Seitenschneider gekürzt und mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen unnötig Platz zwischen **Akku** und Platine wegnehmen oder sich später durch die Hülle bohren.  
+
+Wer mag, kann NOKOlino nun testen. Die Schalterkabel verbinden, eine Spannung von **5V** an die Stromversorungskabel anlegen, kurz warten, Taste drücken. NOKOlino lacht. Mitlachen.  
+  
+### Und weiter
+Funktioniert? Prima. Dann soll NOKOlino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](2_NOKOlino_Stromversorgung).
