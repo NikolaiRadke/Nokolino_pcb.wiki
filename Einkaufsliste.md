@@ -34,7 +34,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
 **1** Netzteil, USB, 5V 1A  
 **4** M2 Senkkopf-Schrauben, 8mm  
 **4** M2 Muttern  
-**-** Schaltlitze in diversen Farben, 0,22mm²
+**-** Schaltlitze in diversen Farben, 0,22mm²  
 **-** Montageband  
 **-** Klebstoff, z.B. UHU Endfest 300
 **-** Etwas Schmirgelpapier  
