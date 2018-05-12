@@ -22,8 +22,7 @@
 **1** kleiner Kabelbinder  
 
   
-Alle diese Teile auf einem Haufen sollte dann so aussehen:  
-(**ACHTUNG:** Das Lademodul stimmt nicht!)  
+Alle diese Teile auf einem Haufen sollte dann so aussehen:    
   
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material_innen.png)
   
