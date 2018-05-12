@@ -4,7 +4,7 @@ NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über das **Lademo
 
 ## USB-Port und Schalter  
 
-Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Mit gutem Zwei-Komponentenkleber hält das für immer, braucht aber auch 12 Stunden zum Aushärten. Mit schnellklebendem Zwei-Komponentenkleber dauert das ganze nur 20 Minuten, hält aber ähnlich gut. Eine Frage der verfügbaren Zeit. Aufpassen, dass kein Klebstoff in den Port und in den Schalter kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken.  
+Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Mit gutem Zwei-Komponentenkleber hält das für immer, braucht aber auch 12 Stunden zum Aushärten. Mit schnellklebendem Zwei-Komponentenkleber dauert das ganze nur 20 Minuten, hält aber ähnlich gut. Eine Frage der verfügbaren Zeit. Aufpassen, dass kein Klebstoff in den Port und in den Schalter kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken. Beim Fixieren für die Wartezeit darauf achten, dass der Schalter nicht gequetscht wird.    
 
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino_2/schalter.png)  
 
