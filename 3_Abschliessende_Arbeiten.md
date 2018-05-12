@@ -1,0 +1,13 @@
+# Teil 3: Abschließende Arbeiten  
+ 
+Das Meiste wäre geschafft. Jetzt werden die einzelnen Schichten zu einem attraktiven Elektro-Burger zusammengeführt. 
+  
+Die **Taster** werden mit den **Kappen** bestückt und erhalten jeweils einen Tropfen Klebstoff. Die Platine wird auf die **obere Platine** gelegt und beschwert, damit die Kappen der Taster mit der Platine fest verklebt sind. Das ist etwas fummelig, da der Akku nicht plan ist, geht aber auch mit einer Klemmzwinge. Erst nach Aushärten des Klebers die Beschwerung abnehmen. So kann das Innenleben bei Bedarf noch geöffnet werden, indem die Taster aus dem Kappen gezogen werden. Sehr praktisch.  
+  
+### Endspurt  
+  
+Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
+  
+Das ist die letzte Gelegenheit, noch einmal die **Firmware** anzupassen. Wurde für ein Steckbrett-Prototypen Zeile **34** gesetzt? Dann sollte diese Zeile jetzt wieder auskommentiert werden. Stimmt die Lautstärke? Bei Bedarf anpassen.  
+  
+Weiter geht es mit [Bauanleitung Monster](NOKOlino_Huelle).  
