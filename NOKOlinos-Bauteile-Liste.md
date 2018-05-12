@@ -17,7 +17,7 @@
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
 **4** Taster mit langen Tasten   
 **4** Tastkappen  
-**4** M2-Senkkopf-Schrauben, 10mm  
+**4** M2-Senkkopf-Schrauben, 8mm  
 **4** M2 Muttern  
 **1** kleiner Kabelbinder  
 
