@@ -1,3 +1,13 @@
 # Teil 1: Platinen  
   
 Auf die Hauptplatine werden der **Sockel** für den ATtiny, das **MP3-Modul**, das **Lademodul**, die **Lautsprecheranschlüsse**, die **vier Taster** und die Anschlüsse für USB und Schalter gelötet. 
+
+### Teile auflöten
+
+Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden. Vier Kabel für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
+
+Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
+
+![NOKOlino Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen.png)  
+
+ Anschließend werden auf der Rückseite die Lötpins mit einem Seitenschneider gekürzt und mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen unnötig Platz zwischen **Akku** und Platine wegnehmen oder sich später durch die Hülle bohren.  
