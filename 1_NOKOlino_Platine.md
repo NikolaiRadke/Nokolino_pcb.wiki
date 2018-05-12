@@ -4,7 +4,9 @@ Auf die Hauptplatine werden der **Sockel** für den ATtiny, das **MP3-Modul**, d
 
 ### Teile auflöten
 
-Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden. Vier Kabel für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
+Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden.   
+  
+**Vier Kabel** für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
 
 Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
 
