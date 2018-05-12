@@ -2,8 +2,12 @@
  
 Das Meiste wäre geschafft. Jetzt werden die einzelnen Schichten zu einem attraktiven Elektro-Burger zusammengeführt. 
   
-Die **Taster** werden mit den **Kappen** bestückt und erhalten jeweils einen Tropfen Klebstoff. Die Platine wird auf die **obere Platine** gelegt und beschwert, damit die Kappen der Taster mit der Platine fest verklebt sind. Das ist etwas fummelig, da der Akku nicht plan ist, geht aber auch mit einer Klemmzwinge. Erst nach Aushärten des Klebers die Beschwerung abnehmen. So kann das Innenleben bei Bedarf noch geöffnet werden, indem die Taster aus dem Kappen gezogen werden. Sehr praktisch.  
+Die **Taster** werden mit den **Kappen** bestückt und erhalten jeweils einen Tropfen Klebstoff. Die Platine wird auf die **obere Platine** gelegt und beschwert, damit die Kappen der Taster mit der Platine fest verklebt sind. Das ist etwas fummelig, da der Akku nicht plan ist, geht aber auch mit einer Klemmzwinge. Erst nach Aushärten des Klebers die Beschwerung abnehmen. So kann das Innenleben bei Bedarf noch geöffnet werden, indem die Taster aus dem Kappen gezogen werden. Sehr praktisch. 
   
+![NOKOlino Zusammen](http://www.nikolairadke.de/NOKOlino_2/innen_oben.png)   
+  
+NOKOlino kann nun verwendet werden. Der Schalter sollte leicht zu drücken sein. Ggf. kontrollieren, ob die Kabel richtig liegen und nicht blockieren.  
+
 ### Endspurt  
   
 Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
