@@ -14,9 +14,10 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
   
 * **Neue Sprachsets**: auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
 * **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das Gleiche gilt für die Anleitung.  
+* **Schalter/USB-Kombination**: Eine Schwachstelle, mit der ich noch nicht wirklich zufrieden bin. Hat jemand Ideen?  
 
 ### Ausblick  
-Ich bin sehr gespannt auf die Reaktionen. NOKO erfreut sich großer Beliebtheit, vielleicht kann NOKOlino ja die Lücke füllen für jene, denen NOKO zu kompliziert ist.  
+Für NOKOlino sind keine Erweiterungen mehr geplant. Ich bin sehr gespannt auf die Reaktionen. NOKO erfreut sich großer Beliebtheit, vielleicht kann NOKOlino ja die Lücke füllen für jene, denen NOKO zu kompliziert ist.  
   
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
