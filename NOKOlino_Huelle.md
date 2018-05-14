@@ -14,7 +14,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
   
 **4.** Gesicht entwerfen: NOKO kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKOlino ausschauen soll.  
   
-**5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen.  
+**5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
 
 **6.** Vorder- und Rückseite Rechts auf Rechts stecken. Zusammennähen.  Dabei eine Öffnung für **USB-Anschluss und Schalter** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
