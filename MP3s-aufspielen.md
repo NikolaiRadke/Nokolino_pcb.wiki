@@ -6,7 +6,7 @@ Nun werden die Sprachdateien auf das Modul geladen. Der geneigte Schöpfer hat d
   
 Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompiliert (x86_64) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
   
-1. Testen, ob ``` ./jq6500 ``` läuft und das Modul gefunden wird.  
+1. Testen, ob ``` ./jq6500 ``` läuft.  
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
