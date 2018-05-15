@@ -10,11 +10,12 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
-5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
-  ``` ./jq6500 ../mp3/male/* ``` (männlich)   
-  ``` ./jq6500 ../mp3/female/* ``` (weiblich)   
+5. Mit dem Kommando ``` ./jq6500 -S ``` zeigt das Tool die Speichergröße an.  
+6. Die MP3s mit einem der folgenden Kommandos aufspielen:  
+  ``` ./jq6500 -W ../mp3/male/* ``` (männlich)   
+  ``` ./jq6500 -W ../mp3/female/* ``` (weiblich)   
 
-### Windows (8MBit und 16MBit-Varianten)  
+### Windows  
   
 Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
 1. Zweiten Tabulator anwählen.  
