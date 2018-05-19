@@ -1,0 +1,7 @@
+Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte NOKOlino-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
+
+Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/NEWS.md)  
+
+## 2018
+
+* **19.05.2018** Das Repository für NOKOlino 2, die noch leichter zu bauende aber nicht weniger freche **PCB**-Variante des kleinen Monsters ist fertig! Genau rechtzeitig zur kommenden **Maker Faire 2018**, vom 25. bis 27. Mai in Berlin.  
