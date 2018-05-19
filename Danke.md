@@ -13,7 +13,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
 * **"Brickhub"** für Fehlerkorrekturen.  
-* **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
+* **"mettmaniac"** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 
 Verwendete Ressourcen:  
 
