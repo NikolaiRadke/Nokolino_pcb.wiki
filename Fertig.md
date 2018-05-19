@@ -4,7 +4,7 @@
   
 ![NOKOlino ist fertig](http://www.nikolairadke.de/NOKOlino_2/nokolino_fertig.png)  
   
-Sein Akku sollte bei 1000mAh etwa zweieinhalb bis drei Tage halten. Wird er via USB geladen, ergibt sich noch, baulich bedingt, ein Interessantes Detail: Die LED auf dem Lademodul zeigt an, ob er noch geladen wird. NOKOlino leuchtet beim Laden also rot. Im Schritt...  
+Sein Akku sollte bei 1000mAh etwa zweieinhalb bis drei Tage halten. Wird er via USB geladen, ergibt sich noch, baulich bedingt, ein Interessantes Detail: Die **LED** auf dem Lademodul zeigt an, ob er noch geladen wird. NOKOlino leuchtet beim Laden also rot. Im Schritt...   
   
 ### Noch was?
   
