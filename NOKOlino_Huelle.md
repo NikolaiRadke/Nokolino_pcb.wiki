@@ -18,7 +18,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
 
 **6.** Vorder- und Rückseite Rechts auf Rechts stecken. Zusammennähen.  Dabei eine Öffnung für **USB-Anschluss und Schalter** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
-**7.** Hülle vorsichtig um NOKOlino ziehen. NOKOlino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem.  
+**7.** Hülle vorsichtig um NOKOlino ziehen. NOKOlino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
 **8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren:
   
