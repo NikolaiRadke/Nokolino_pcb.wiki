@@ -4,7 +4,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
   
 **Zeitaufwand:** 2 Stunden.  
   
-**1.** NOKOlinos Innenleben mit dünnem Filz umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet.    
+**1.** NOKOlinos Innenleben mit dünnem Filz umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet NOKOlino unentwegt, was den kleinen Racker zu einem Alptraum machen würde.    
   
 **2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden.  
 
