@@ -4,4 +4,4 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
-* **19.05.2018** Das Repository für NOKOlino 2, die noch leichter zu bauende aber nicht weniger freche **PCB**-Variante des kleinen Monsters ist fertig! Genau rechtzeitig zur kommenden **Maker Faire 2018**, vom 25. bis 27. Mai in Berlin.  
+* **19.05.2018** Das Repository für NOKOlino 2, die noch leichter zu bauende aber nicht weniger freche **PCB**-Variante des kleinen Monsters ist fertig! Genau rechtzeitig zur kommenden **Maker Faire 2018**, vom 25. bis 27. Mai in Berlin, FEZ!   
