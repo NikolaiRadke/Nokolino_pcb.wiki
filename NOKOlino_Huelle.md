@@ -8,7 +8,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
   
 **2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden.  
 
-**3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine VOrder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
+**3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
 ![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino_2/nokolino_huelle.png)    
   
