@@ -34,7 +34,8 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 
 ### Und natürlich...  
   
-- Schaltlitze in diversen Farben, 0,22mm²  
+- Schaltlitze in diversen Farben, 0,14mm²  
+- Ggf. etwas starrer Draht oder 6 Stiftleistenpins für das Lademodul  
 - Netzteil, 5V 1A mit Micro-USB-Kabel.
   
 
