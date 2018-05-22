@@ -8,6 +8,8 @@ Die **Taster** werden mit den **Kappen** bestückt und erhalten jeweils einen Tr
   
 NOKOlino kann nun verwendet werden. Der Schalter sollte leicht zu drücken sein. Ggf. kontrollieren, ob die Kabel richtig liegen und nicht blockieren.  
 
+**Optional:** Wer mag, kann noch die offen liegenden Pins auf der Rückkseite links und rechts neben dem Akku mit Acryl- oder Isolierband überdecken, damit sie später nicht erstastbar sind, sollten sie etwas zu lang geraten sein. Auch ein Streifen selbstklebendes Moosgummi funktioniert prima.  
+
 ### Endspurt  
   
 Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
