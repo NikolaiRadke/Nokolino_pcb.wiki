@@ -5,7 +5,7 @@ eingesetzt.
 
 ### Teile auflöten
 
-Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden.   
+Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden. Beim **Lademodul** fehlen jedoch die Beinchen: Entweder können hier Pins einer Stiftleiste verwendet werden, oder einfach etwas Draht durchgeführt und oben und unten angelötet und dann gekürzt werden. Alternativ kann auch das Modul mit Lötzinn direkt angelötet werden.    
   
 **Vier Kabel** für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
 
