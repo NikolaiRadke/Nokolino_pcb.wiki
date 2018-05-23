@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
+* **23.05.2018** Ältere 16Mbit-Module werden jetzt wieder unterstützt.  
 * **22.05.2018** Statt 0,22mm verwendet NOKOlino 0,14mm-Litze.  
 * **20.05.2018** Ein Feedback-Bild eines NOKOlinos kann bewundert werden.  
 * **19.05.2018** Das Repository für NOKOlino 2, die noch leichter zu bauende aber nicht weniger freche **PCB**-Variante des kleinen Monsters ist fertig! Genau rechtzeitig zur kommenden **Maker Faire 2018**, vom 25. bis 27. Mai in Berlin, FEZ!   
