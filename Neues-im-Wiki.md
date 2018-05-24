@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
+* **24.05.2018** Das 16MBit Sprachset wurde optimiert. Es sind nun 10 Dateien mehr.  
 * **23.05.2018** Ältere 16Mbit-Module werden jetzt wieder unterstützt.  
 * **22.05.2018** Statt 0,22mm verwendet NOKOlino 0,14mm-Litze.  
 * **20.05.2018** Ein Feedback-Bild eines NOKOlinos kann bewundert werden.  
