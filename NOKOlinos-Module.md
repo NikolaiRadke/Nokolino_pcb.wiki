@@ -26,7 +26,7 @@ Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberflä
   
 ![NOKOlino Lautsprecher](http://www.nikolairadke.de/NOKOlino_2/lautsprecher.png)
 
-Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in die obere Platine des NOKOlinos besonders einfach und platzsparend. Preis pro Stück: **4,50€**.
+Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in die obere Platine des NOKOlinos besonders einfach und platzsparend. Preis pro Stück: ca. **6€**.
   
 ### Akku  
   
