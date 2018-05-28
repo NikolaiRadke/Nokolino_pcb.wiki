@@ -6,7 +6,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
   
 **1.** NOKOlinos Innenleben mit dünnem Filz umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet NOKOlino unentwegt, was den kleinen Racker zu einem Alptraum machen würde.    
   
-**2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden.  
+**2.** Schnittmuster [hier herunterladen](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/schematics/NOKOlino_Pattern.pdf) ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden.  
 
 **3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
