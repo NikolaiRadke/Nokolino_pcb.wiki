@@ -4,7 +4,8 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
-* **28.05.2018** NOKOlino bedankt sich bei seinen vielen neuen Freunden der Maker Faire Berlin!  
+* **28.05.2018** Das Schnittmuster ist nun leichter vom Wiki aus zu finden.  
+* **27.05.2018** NOKOlino bedankt sich bei seinen vielen neuen Freunden von der Maker Faire Berlin!  
 * **24.05.2018** Das 16MBit-Sprachset wurde optimiert. Es sind nun 10 Dateien mehr.  
 * **23.05.2018** Ältere 16Mbit-Module werden jetzt wieder unterstützt.  
 * **22.05.2018** Statt 0,22mm verwendet NOKOlino 0,14mm-Litze.  
