@@ -8,7 +8,9 @@ Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der S
 
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino_2/schalter.png)  
 
-Die **Schalterkabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt und an den mittleren und einen der äußeren Pins gelötet, je nach Belieben. Anschließend werden noch **USB+** und **USB-** angelötet. Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
+Die **Schalterkabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt und an den mittleren und einen der äußeren Pins gelötet, je nach gewünschter Einschaltstellung. Die anderen Enden kommen an der Platine an die **On/Off**-Pins, welches Kabel wo lieht ist dabei unwichtig. Anschließend werden noch **USB+** und **USB-** der Platine an, je nach Ausführung, **VIN** oder **VBUS** (was auch immer das bedeutet) und **GND** angelötet. 
+
+Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
   
 ### Akku
 
