@@ -1,6 +1,6 @@
 # NOKOlino (PCB)
 
-Dies ist das neue Wiki für NOKOlino 2, dem NOKOlino aus **gedruckten Platinen**. Wer Handarbeit vorzieht, sollte zum alten [NOKOlino](https://github.com/NikolaiRadke/NOKOlino) wechseln.  
+Dies ist das neue Wiki für NOKOlino 2, dem NOKOlino aus **gedruckten Platinen**. Wer Handarbeit vorzieht, sollte zum alten [NOKOlino](https://github.com/NikolaiRadke/NOKOlino/wiki) wechseln.  
 
 Stand: 28.05.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Neues-im-Wiki)   
   
