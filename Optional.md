@@ -18,5 +18,5 @@ Das war ja klar. NOKOlino sollte doch eine NOKOlina sein. Wer keine Lust hat, NO
 
 ### Und weiter... immer noch?
 
-Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](Mitmachen).  
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen](Mitmachen).  
 
