@@ -2,7 +2,7 @@
 Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden. Allerdings nicht nachträglich, daher sollte der geneigte Schöpfer sorgfältig wählen und **vor** dem Zusammenbau den entsprechenden Absatz genau lesen.    
   
 ## NOKOlino mit Fototransistor
-Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, für die auch schon Anschlüsse auf der Platine vorgesehen sind.  
+Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, für die auch schon Anschlüsse auf der Platine vorgesehen sind und NOKOlino schweigt, sobald es dunkel ist.   
 
 ### Benötigtes Material  
   
