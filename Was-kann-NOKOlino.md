@@ -27,5 +27,11 @@ Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mit
 ### Anleitung
 Wie man NOKOlino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
+### Geht da noch mehr?
+Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Optional) behandelt werden. Wer also an den folgenden Features interessiert wäre, muss dort vorher einen Blick reinwerfen:
+* NOKOlino mit Fototransistor  
+* NOKOlino kabellos  
+* NOKOlino nachträglich bespielbar  
+  
 ### Weiter geht's
 Dieses Wiki soll wie bei NOKO jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll beschrieben werden, wie jeder NOKOlino selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOlinos-Module).
