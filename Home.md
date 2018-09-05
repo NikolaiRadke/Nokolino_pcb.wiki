@@ -42,6 +42,6 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 [Bauanleitung Monster](NOKOlino_Huelle)  
 [Fertig](Fertig)  
 [Optionale Features](Optional)  
-[Mitmachen](Mitmachen)  
+[Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)    
