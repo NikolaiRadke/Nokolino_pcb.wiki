@@ -1,0 +1,19 @@
+# Optionale Features
+Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden.  
+  
+## NOKOlino mit Fototransistor
+Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. 
+
+**Folgt in Kürze**  
+  
+## NOKOlino kabellos
+So ein USB-Port ist doch recht filigran. Einmal drauf getreten und NOKOlino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul** und ein in NOKOlinos Hand liegender **rastender Taster**.  
+
+**Folgt in Kürze**
+  
+## NOKOlino nachträglich bespielen  
+Das war ja klar. NOKOlino sollte doch eine NOKOlina sein. Wer keine Lust hat, NOKOlino wieder mühsam zu narkotisieren und Nähte aufzutrennen, kann nun über den USB-Port mit Hilfe eines **Adapters** und eines **dreistufigen Schalters** jederzeit NOKOlinos Gehirn neu bespielen. Irgendwie gruselig.  
+
+**Folgt in Kürze**  
+
+
