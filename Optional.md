@@ -1,4 +1,7 @@
 # Optionale Features
+
+**SEITE IST IN ARBEIT!**  
+
 Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden. Allerdings nicht nachträglich, daher sollte der geneigte Schöpfer sorgfältig wählen und **vor** dem Zusammenbau den entsprechenden Absatz genau lesen.    
   
 ## NOKOlino mit Fototransistor
