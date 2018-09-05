@@ -4,6 +4,10 @@ Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden.
 ## NOKOlino mit Fototransistor
 Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. 
 
+###Benötigtes Material
+* 1 Fototransistor **SFH300**  
+* 1 Widerstand **220k**  
+
 **Folgt in Kürze**  
   
 ## NOKOlino kabellos
