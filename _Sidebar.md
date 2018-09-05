@@ -17,7 +17,7 @@
 [Bauanleitung Monster](NOKOlino_Huelle)  
 [Fertig](Fertig)  
 [Optionale Features](Optional)  
-[Mitmachen](Mitmachen)  
+[Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)  
 [NOKOlino in Make Magazin](NOKOlino-Make)
