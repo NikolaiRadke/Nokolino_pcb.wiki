@@ -17,4 +17,4 @@ Wer immer noch nicht genug hat, kann NOKOlino mit optionalen Features versehen. 
   
 ### Und weiter... immer noch?
 
-Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](Mitmachen).  
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](Mitmachen)  
