@@ -41,6 +41,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
 [Bauanleitung Monster](NOKOlino_Huelle)  
 [Fertig](Fertig)  
+[Optionale Features](Optional)  
 [Mitmachen](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)    
