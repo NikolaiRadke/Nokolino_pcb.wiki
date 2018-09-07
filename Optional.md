@@ -18,7 +18,7 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
   
 ## NOKOlino kabellos  
   
-Idee: [Daniel Bachfeld (Make:](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
+Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
 So ein USB-Port ist doch recht filigran. Einmal drauf getreten und NOKOlino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul** und ein in NOKOlinos Hand liegender **rastender Taster**.  
 
 **Folgt in Kürze**
