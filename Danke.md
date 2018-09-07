@@ -8,14 +8,15 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Carsten Caniglia** für die männliche Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia). 
 * **Norma Anthes** für die weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
 * **Thomas Stolt** für die Entwicklung der Platine.  
-* **Helga Hanssen** vom Make Magazin für die Vorstellung im Heise-Ticker und im Magazin.  
+* **Helga Hanssen (Make:)** für die Vorstellung im Heise-Ticker und im Magazin.  
+* **Make: Magazin** für die Maker Faires und die Bausätze.  
   
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
 * **"Brickhub"** für Fehlerkorrekturen.  
 * **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 * **Horst Friedrich** - für die Phototransistor-Idee.
-* **Daniel Bachfeld** - für die kabellose QI-Idee.
+* **Daniel Bachfeld (Make:)** - für die kabellose QI-Idee.
 * **Thomas Stolt** - für Fehlerkorrekturen und NOKOlino_2.  
 * **"Nickneck"** - für das "Übersetzen" des JQ6500 Uploaders.  
 
