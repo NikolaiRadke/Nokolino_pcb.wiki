@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
+* **10.09.2018** Kleine Fehlerkorrekturen.  
 * **05.09.2018** Ein Kaptiel für **optionale Features** wurde hinzugefügt und wird nun schrittweise befüllt.  
 * **28.05.2018** Das Schnittmuster ist nun leichter vom Wiki aus zu finden.  
 * **27.05.2018** NOKOlino bedankt sich bei seinen vielen neuen Freunden von der Maker Faire Berlin!  
