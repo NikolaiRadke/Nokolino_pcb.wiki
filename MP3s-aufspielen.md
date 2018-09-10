@@ -47,4 +47,4 @@ Das ist kein Problem. Allerdings wird ein fertiger NOKOlino durch den USB-Port d
 
 ### Das Modul ist beschrieben. Und nun?
 
-Nun wird ein Prototyp erstellt, um NOKOlino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino/wiki/Prototyp)  
+Nun wird ein Prototyp erstellt, um NOKOlino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp)  
