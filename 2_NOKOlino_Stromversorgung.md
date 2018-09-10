@@ -14,7 +14,7 @@ Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolie
   
 ### Akku
 
-Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden.  
+Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
   
 ![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_anschluss.png)  
 
