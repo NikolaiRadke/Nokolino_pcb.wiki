@@ -1,4 +1,4 @@
-#Hinweise zum NOKOlino-Bausatz
+# Hinweise zum NOKOlino-Bausatz
 
 Hallo, lieber NOKOlino-Freund! Schön, dass es der kleine Racker in ein neues Heim geschafft hat. Vor dem Zusammenbau kommen hier noch einige kurze Hinweise, was für den Bausatz zu beachten ist.
 
