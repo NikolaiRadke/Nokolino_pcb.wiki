@@ -29,6 +29,7 @@ Wie man NOKOlino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung)
 
 ### Geht da noch mehr?
 Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Optional) behandelt werden. Wer also an den folgenden Features interessiert wäre, muss dort vorher einen Blick reinwerfen:
+* NOKOlino mit Startton  
 * NOKOlino mit Fototransistor  
 * NOKOlino kabellos  
 * NOKOlino nachträglich bespielbar  
