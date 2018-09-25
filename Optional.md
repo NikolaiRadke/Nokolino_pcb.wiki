@@ -20,6 +20,11 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
 
 **Folgt in Kürze**  
   
+## NOKOlino reagiert im Schlaf  
+  
+Idee: **Thomas Stolt**  
+Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird.  
+  
 ## NOKOlino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
