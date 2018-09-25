@@ -6,7 +6,7 @@ Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden. Allerding
   
 ## NOKOlino piept zum Start  
 
-Ist er jetzt an oder nicht? Einige User wünschten sich ein kurzes Signal, wenn NOKOlino nach dem Einschalten bereit ist. Dazu die **Kommentarstriche** in **Zeile 66** entfernen. Fertig. Piep.  
+Ist er jetzt an oder nicht? Einige User wünschten sich ein kurzes Signal, wenn NOKOlino nach dem Einschalten bereit ist. Dazu die **Kommentarstriche** in **Zeile 67** entfernen. Fertig. Piep.  
   
 ## NOKOlino mit Fototransistor
 
@@ -23,7 +23,9 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
 ## NOKOlino reagiert im Schlaf  
   
 Idee: **Thomas Stolt**  
-Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird.  
+Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird. Dazu die Kommentarstriche in **Zeile 66** entfernen.   
+  
+**Hinweis:** Wer dieses Feature nachträglich einbauen will, muss auch ein aktuelles Sprachset auf dem Modul haben! Also besser neu bespielen.     
   
 ## NOKOlino kabellos  
   
