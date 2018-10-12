@@ -1,3 +1,5 @@
+![NOKO](http://www.nikolairadke.de/NOKOlino_2/nokolino_klein2.png)
+
 **Navigation**
 
 [Home](Home)  
