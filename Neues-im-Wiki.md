@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
+* **13.10.2018** NOKOlino hat ein neues Logo bekommen.  
 * **25.09.2018** NOKOlino hat optionale Features bekommen.  
 * **10.09.2018** Kleine Fehlerkorrekturen.  
 * **05.09.2018** Ein Kaptiel für **optionale Features** wurde hinzugefügt und wird nun schrittweise befüllt.  
