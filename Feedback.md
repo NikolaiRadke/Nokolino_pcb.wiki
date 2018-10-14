@@ -9,14 +9,14 @@ Dank des Community-Feedbacks konnten einige Fehler entfernt und letztlich diese 
   
 Das Bild haben mit *Beate und Michael Lahm* zugeschickt. Toll geworden, ne?  
   
-![Beate und Michael](https://www.nikolairadke.de/NOKOlino/feedback_beateundmichael.png)  
+![Beate und Michael](https://www.nikolairadke.de/NOKOlino_2/feedback_beateundmichael.png)  
   
 Dieser Halunke kommt von *Jule aus Coburg*.
 
-![Jule](https://www.nikolairadke.de/NOKOlino/feedback_jule.png)  
+![Jule](https://www.nikolairadke.de/NOKOlino_2/feedback_jule.png)  
   
 Das Monster hier hat Stefan Völlmer gemacht:
 
-![Stefan Völlmer](https://www.nikolairadke.de/NOKOlino/feedback_stefan.png)  
+![Stefan Völlmer](https://www.nikolairadke.de/NOKOlino_2/feedback_stefan.png)  
   
 [Danksagungen](Danke)  
