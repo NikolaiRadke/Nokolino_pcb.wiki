@@ -37,9 +37,9 @@ Anschließend kann das Fenster geschlossen werden. Fertig.
 
 Als heitere Idee fehlt auf etlichen Modulen die Oberfläche. Sie manuell im Internet zu suchen und zu starten wird nicht funktionieren, sie muss auf dem Modul liegen. Wer Linux zur Verfügung hat, sollte wie im oberen Abschnitt verfahren. Wem ein modernes Betriebsystem (hihihi) nicht vergönnt ist, für den habe ich ein Mini-Linux erstellt.  
   
-Im Repository [JQ6500-rescue-tool](https://github.com/NikolaiRadke/JQ6500-rescue-tool) stelle ich ein kleines (ca. 20MB), bootfähiges **ISO-Image** bereit (BIOS und UEFI), um eine CDROM, DVD oder einen USB-Stick zu erstellen und mit nur einem Tastendruck die fehlende Software auf das Modul zu spielen.
+*1.* Im Repository [JQ6500-rescue-tool](https://github.com/NikolaiRadke/JQ6500-rescue-tool) stelle ich ein kleines (ca. 20MB), bootfähiges **ISO-Image** bereit (BIOS und UEFI), um eine CDROM, DVD oder einen USB-Stick zu erstellen und mit nur einem Tastendruck die fehlende Software auf das Modul zu spielen.
 
-Wer Zugang zu einem Linux-System hat, kann mit dem Linux-Tool ganz einfach die Oberfläche, sogar in *Englischer Übersetzung* aufspielen. Das geht mit dem Kommando ``` ./jq6500 -X```.  
+*2*. Wer Zugang zu einem *Linux*-System hat, kann mit dem Linux-Tool ganz einfach die Oberfläche, sogar in *Englischer Übersetzung* aufspielen. Das geht mit dem Kommando ``` ./jq6500 -X```.  
   
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
