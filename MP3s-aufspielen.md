@@ -39,7 +39,7 @@ Als heitere Idee fehlt auf etlichen Modulen die Oberfläche. Sie manuell im Inte
   
 *1.* Im Repository [JQ6500-rescue-tool](https://github.com/NikolaiRadke/JQ6500-rescue-tool) stelle ich ein kleines (ca. 20MB), bootfähiges **ISO-Image** bereit (BIOS und UEFI), um eine CDROM, DVD oder einen USB-Stick zu erstellen und mit nur einem Tastendruck die fehlende Software auf das Modul zu spielen.
 
-*2*. Wer Zugang zu einem *Linux*-System hat, kann mit dem Linux-Tool ganz einfach die Oberfläche, sogar in *Englischer Übersetzung* aufspielen. Das geht mit dem Kommando ``` ./jq6500 -X```.  
+*2*. Wer Zugang zu einem **Linux**-System hat, kann mit dem Linux-Tool ganz einfach die Oberfläche, sogar in englischer Übersetzung aufspielen. Das geht mit dem Kommando ``` ./jq6500 -X```.  
   
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
