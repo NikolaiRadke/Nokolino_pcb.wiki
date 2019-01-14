@@ -57,7 +57,7 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
   
 ### NOKOlino-Firmware flashen
 
-Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden. Dazu wird zunächst **NOKOlino.ino** in der IDE geöffnet.
+Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird zunächst **NOKOlino.ino** in der IDE geöffnet.
   
 Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Wichtig wäre nur ein Schritt:
   
