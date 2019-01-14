@@ -22,7 +22,8 @@ Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereite
 ### Arduino vorbereiten  
  
 1. Den Arduino (UNO, Nano,...) mit dem PC verbinden.
-2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den Arduino laden.
+2. Kontrollieren, ob auch das richtige Board unter ``` Werkzeuge > Board ``` eingestellt ist, also ``` Arduino/Genuino UNO ``` bzw. ``` Arduino Nano ```.  
+3. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den Arduino laden.
   
 ### ATtiny und Arduino verbinden
 
