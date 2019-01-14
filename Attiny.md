@@ -49,7 +49,7 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
 3. Unter ``` Werkzeuge > Board > ATtiny ``` einstellen.
-4. Unter ``` Werkzeuge > Prozessor ``` nun ``` ATtiny85 ``` bzw. ``` ARtiny45 ``` auswählen.  
+4. Unter ``` Werkzeuge > Prozessor ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
 5. Unter ``` Werkzeuge > Clock > 8 MHz (internal) ``` auswählen.  
 4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
