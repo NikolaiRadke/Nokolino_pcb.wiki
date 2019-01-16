@@ -60,10 +60,11 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird zunächst **NOKOlino.ino** in der IDE geöffnet.
   
-Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Wichtig wäre nur ein Schritt:
+Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Es muss nur wenig eingestellt werden:
   
-1. Soll NOKOlino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **34** definiert werden.    
-3. Voice-Set in Zeile **37** und **38** bzw. für ein eigenes Set **39** auswählen.  
+1. Soll NOKOlino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **35** definiert werden.  
+2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für NOKOlino, 22 für NOKOlina. Einfach ausprobieren.    
+3. Voice-Set in Zeile **38** und **39** bzw. für ein eigenes Set **40** auswählen.  
 4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
 5. (Optional) Batteriewarnung deaktivieren in Zeile **63**.  
 6. Sketch hochladen.  
