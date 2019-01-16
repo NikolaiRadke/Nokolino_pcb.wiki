@@ -66,7 +66,7 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
 2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für NOKOlino, 22 für NOKOlina. Einfach ausprobieren.    
 3. Voice-Set in Zeile **38** und **39** bzw. für ein eigenes Set **40** auswählen.  
 4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
-5. (Optional) Batteriewarnung deaktivieren in Zeile **63**.  
+5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
 6. Sketch hochladen.  
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
