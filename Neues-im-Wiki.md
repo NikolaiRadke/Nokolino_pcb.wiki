@@ -2,6 +2,11 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/NEWS.md)  
 
+
+## 2019  
+
+* **16.01.2019** Hinweise zur Lautstärkeregelung wurden hinzugefügt.  
+  
 ## 2018
 
 * **13.10.2018** NOKOlino hat ein neues Logo bekommen.  
