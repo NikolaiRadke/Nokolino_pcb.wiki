@@ -2,7 +2,7 @@
 
 Dies ist das neue Wiki für NOKOlino 2, dem NOKOlino aus **gedruckten Platinen**. Wer Handarbeit vorzieht, sollte zum alten [NOKOlino](https://github.com/NikolaiRadke/NOKOlino/wiki) wechseln.  
   
-Besitzer eines **NOKOlino-Bausatzes**, der nicht im Workshop gebaut wurde, beachten bitte diese [Hinweise](Hinweise_PCB).
+Besitzer eines **NOKOlino-Bausatzes**, der nicht im Workshop gebaut, aber auf der Maker Faire gekauft wurde, beachten bitte diese [Hinweise](Hinweise_PCB).
 
 Stand: 16.01.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Neues-im-Wiki)   
   
