@@ -4,7 +4,8 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 
 ## 2019  
-
+  
+* **03.08.2019** Optionales Feature zum Neubespielen das MP3-Moduls via USB hinzugefügt.  
 * **16.01.2019** Hinweise zur Lautstärkeregelung wurden hinzugefügt.  
   
 ## 2018
