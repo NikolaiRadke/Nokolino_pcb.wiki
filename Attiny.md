@@ -49,7 +49,7 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
-3. Unter ``` Werkzeuge > Board > ATtiny ``` einstellen.
+3. Unter ``` Werkzeuge > Board > ATtiny25/45/85 ``` einstellen.
 4. Unter ``` Werkzeuge > Prozessor ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
 5. Unter ``` Werkzeuge > Clock > 8 MHz (internal) ``` auswählen.  
 4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
@@ -67,7 +67,10 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
 3. Voice-Set in Zeile **38** und **39** bzw. für ein eigenes Set **40** auswählen.  
 4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
 5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
-6. Sketch hochladen.  
+6. (Optional) NOKOlino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
+7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
+8. (Optional) Soll NOKOlino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
+9. Sketch hochladen.  
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
   
