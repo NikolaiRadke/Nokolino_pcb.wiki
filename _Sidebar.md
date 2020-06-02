@@ -1,9 +1,9 @@
-![NOKO](http://www.nikolairadke.de/NOKOlino_2/nokolino_klein3.png)
+![Nokolino](http://www.nikolairadke.de/NOKOlino_2/nokolino_klein3.png)
 
 **Navigation**
 
 [Home](Home)  
-[Was kann NOKOlino?](Was-kann-NOKOlino)  
+[Was kann Nokolino?](Was-kann-NOKOlino)  
 [Anleitung](Anleitung)  
 [Benötige Module](NOKOlinos-Module)  
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
@@ -22,6 +22,6 @@
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)  
-[NOKOlino in Make Magazin](NOKOlino-Make)
+[Nokolino in Make Magazin](NOKOlino-Make)
  
   
