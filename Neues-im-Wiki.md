@@ -2,6 +2,9 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/NEWS.md)  
 
+## 2020
+  
+* **03.06.2020** Das Repository wird überarbeitet.  
 
 ## 2019  
   
