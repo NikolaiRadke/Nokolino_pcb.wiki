@@ -11,7 +11,7 @@ So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner 
 
 Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
   
-![Nokolino stilisiert](http://www.nikolairadke.de/NOKOlino_2/nokolino_5.png)
+![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. zwe Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen weniger als **20€**, allerdings ohne die Platinen. Demnächst wird ein komplettes Set beim Heise-Verlag erhältlich sein, aufgrund von zusätzlichen Personalkosten wird das natürlich teurer werden. Mehr dazu demnächst. Wer fragen zu den Platinen hat, kann sich gerne an mich wenden.  
