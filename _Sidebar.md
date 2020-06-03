@@ -1,4 +1,4 @@
-![Nokolino](http://www.nikolairadke.de/NOKOlino_2/nokolino_klein3.png)
+![NOKO](http://www.nikolairadke.de/Nokolino/nokolino_sidebar.png)
 
 **Navigation**
 
