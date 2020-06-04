@@ -40,7 +40,7 @@ Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Opti
 * Nokolino ohne Startton  
 * Nokolino mit Fototransistor    
 * Nokolino kabellos  
-* NOKOlino nachträglich bespielbar  
+* Nokolino nachträglich bespielbar  
   
 ## Weiter geht's
   
