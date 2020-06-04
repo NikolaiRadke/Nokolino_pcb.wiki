@@ -16,7 +16,7 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
   
 ### MP3-Modul JQ6500  
   
-![JQ6500](http://www.nikolairadke.de/Nokolino_pcb/mp3modul.png)  
+![JQ6500](http://www.nikolairadke.de/NOKOlino_2/mp3modul.png)  
   
 Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. Die verwendete Variante ist mit **32 MBit**, also **4 MByte** ausgestattet, um das Sprachset zu speichern. Es gibt auch Module mit weniger Speicher, also auf die Speichergröße achten! Wer Pech hat und nur eine **16 MBit**-Variante, also mit **2 MByte** zu ergattern, soll nicht verzagen, es gibt in diesem Repository auch reduzierte Sprachsets.  
   
