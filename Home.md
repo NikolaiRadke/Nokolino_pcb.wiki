@@ -1,17 +1,18 @@
 # ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino_back.jpg)
   
-*** **Achtung, wird gerade überarbeitet. Stand: 03.06.2020** ***  
+*** **Achtung, wird gerade überarbeitet.** ***  
 
 Dies ist das Wiki für Nokolino_pcb , dem Nokolino aus **gedruckten Platinen**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino_diy](https://github.com/NikolaiRadke/Nokolino_diy/wiki) wechseln. Besitzer eines **Nokolino-Bausatzes** schauen bitte in dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki).  
 
-Stand: 03.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Neues-im-Wiki)   
+Stand: 04.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Neues-im-Wiki)   
   
-**Hey Du! Komm mal her!**  
+# Erschaffe ein Monster!  
+  
 So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu Noko ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
 
-Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. Wird nur ein einziges Lied über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
   
-![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)
+![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. zwe Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen weniger als **20€**, allerdings ohne die Platinen. Demnächst wird ein komplettes Set beim Heise-Verlag erhältlich sein, aufgrund von zusätzlichen Personalkosten wird das natürlich teurer werden. Mehr dazu demnächst. Wer fragen zu den Platinen hat, kann sich gerne an mich wenden.  
