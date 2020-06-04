@@ -38,23 +38,22 @@ Damit Nokolino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm**
   
 ![Nokolino Akku](http://www.nikolairadke.de/NOKOlino_2/akku.png)  
   
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh oder 1200mAh, damit sollte Nokolino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh oder 1200mAh, damit sollte Nokolino etwa **60-70 Stunden** ohne Stromnetz überstehen. Der verwendete Akku verfügt über eine integrierte **Schutzschaltung** als Überlastungsschutz. Er wird mit seinem **Walkera-Stecker** an zwei Pins angeschlossen und an die Unterseite der Hauptplatine mit dem Klebepad geklebt. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
   
 ### Lademodul TP4056-Protect  
 
-![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul.png)  
+![Nokolino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul.png)  
   
-Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
+Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrierten Entladeschutz, Sicherheit wird bei Nokolino groß geschrieben, schließlich soll das Monster gefährlich sein und nicht der Akku. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
 ### Micro-USB-Buchse
   
 ![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
   
-Über diese Buchse wird NOKOlino aufgeladen. Die beiden Löcher dienen zur Zugentlastung der Anschlusskabel. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann NOKOlinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Ab etwa **1€** ist sie zu haben.     
+Über diese Buchse wird Nokolino aufgeladen. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann Nokolinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Wird Nokolino an einen Computer angeschlossen, kann ein neues Sprachset aufgespielt werden. Ab etwa **1€** kann man sie kaufen.       
   
-An dieser Buchse wird auch später der Schalter befestigt, um NOKOlino in den Schlaf zu schicken.
+## Weiter...  
   
-## Weiter...
 Das waren alle verwendeten Module. Erhältlich sind sie beim Elektronikhändler des Vertrauens oder allesamt bei einschlägigen Internet-Auktionshäusern.
 
 Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet](NOKOlinos-Bauteile-Liste).
