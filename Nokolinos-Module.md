@@ -24,7 +24,9 @@ Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberflä
   
 ### Oder: MP3-Modul JQ8400  
   
-![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)
+![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)  
+  
+Da die JQ6500-Module mit 4 MByte rar werden, git es mit dem **JQ8400** eine Alternative. Es ist der Nachfolger und kommt mit etwas weniger Strom und weniger Pins aus. Bespielt wird es wie ein USB-Stick, eine spezielle Software, wie bei seinem Vorgänger, ist nicht erforderlich. Naja, fast. Windows hat natürlich seine Eigenheiten, doch dazu später. Gibt es ab **2€**.    
   
 ### Lautsprecher
   
