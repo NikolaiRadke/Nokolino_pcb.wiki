@@ -15,7 +15,7 @@ Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierig
 ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
 ### Voraussetzungen  
-Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. zwe Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen weniger als **20€**, allerdings ohne die Platinen. Demnächst wird ein komplettes Set beim Heise-Verlag erhältlich sein, aufgrund von zusätzlichen Personalkosten wird das natürlich teurer werden. Mehr dazu demnächst. Wer fragen zu den Platinen hat, kann sich gerne an mich wenden.  
+Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. **zwei Stunden**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen weniger als **20€**, allerdings ohne die Platinen. Demnächst wird ein komplettes Set beim Heise-Verlag erhältlich sein, aufgrund von zusätzlichen Personal- und Portokosten wird das natürlich teurer werden. Mehr dazu demnächst. Wer fragen zu den Platinen hat, kann sich gerne an mich wenden.  
   
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem Noko-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Nokolino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
@@ -29,20 +29,20 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 ## Inhalt
 
 [Home](Home)  
-[Was kann Nokolino?](Was-kann-NOKOlino)  
+[Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
-[Benötige Module](NOKOlinos-Module)  
-[Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
-[Benötigtes Material](NOKOlinos-Material)  
+[Benötige Module](Nokolinos-Module)  
+[Liste der elekt. Bauteile](NokoOlinos-Bauteile-Liste)  
+[Benötigtes Material](Nokolinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
-[Bauanleitung Technik](NOKOlino_Technik)  
-[Teil 1: Platinen](1_NOKOlino_Platine)  
-[Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
+[Bauanleitung Technik](Nokolino_Technik)  
+[Teil 1: Platinen](1_Nokolino_Platine)  
+[Teil 2: Stromversorgung](2_Nokolino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
-[Bauanleitung Monster](NOKOlino_Huelle)  
+[Bauanleitung Monster](Nokolino_Huelle)  
 [Fertig](Fertig)  
 [Optionale Features](Optional)  
 [Mitmachen!](Mitmachen)  
