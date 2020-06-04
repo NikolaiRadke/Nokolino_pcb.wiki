@@ -14,7 +14,7 @@ Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noc
 
 Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKOlino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
   
-### MP3-Modul JQ6500  
+### MP3-Modul JQ6500 für V3.0  
   
 ![JQ6500](http://www.nikolairadke.de/NOKOlino_2/mp3modul.png)  
   
@@ -22,7 +22,7 @@ Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500** seinen Dienst. Allerding
   
 Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus. Zu haben sind diese einfach anzusteuernden Module ab **2€**.  
   
-### Oder: MP3-Modul JQ8400  
+### Oder: MP3-Modul JQ8400 für V3.1  
   
 ![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)  
   
@@ -30,15 +30,15 @@ Da die JQ6500-Module mit 4 MByte rar werden, git es mit dem **JQ8400** eine Alte
   
 ### Lautsprecher
   
-![NOKOlino Lautsprecher](http://www.nikolairadke.de/NOKOlino_2/lautsprecher.png)
+![Nokolino Lautsprecher](http://www.nikolairadke.de/NOKOlino_2/lautsprecher.png)
 
-Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in die obere Platine des NOKOlinos besonders einfach und platzsparend. Preis pro Stück: ca. **6€**.
+Damit Nokolino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in die obere Platine des Nokolinos besonders einfach und platzsparend. Preis pro Stück: ca. **6€**.
   
 ### Akku  
   
-![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku.png)  
+![Nokolino Akku](http://www.nikolairadke.de/NOKOlino_2/akku.png)  
   
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh, damit sollte NOKOlino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh oder 1200mAh, damit sollte Nokolino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
   
 ### Lademodul TP4056-Protect  
 
