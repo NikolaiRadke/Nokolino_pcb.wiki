@@ -5,11 +5,20 @@ All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Plati
 ## Material zum Nähen   
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material.png)
 
-* Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein 
-* Dünner Filz - um das Innenleben einzuwickeln   
-* Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll  
-* Sticktwist - für NOKOlinos Mund und um Augen und Nasen anzunähen    
-* Passendes Nähgarn - um NOKOlinio zusammenzunähen  
-* Füllwatte - um NOKO in seine sportliche oder adipöse Form zu bringen  
-
+* Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein. 
+* Dünner Filz - um das Innenleben einzuwickeln.   
+* Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll.  
+* Sticktwist - für NOKOlinos Mund und um Augen und Nasen anzunähen.    
+* Passendes Nähgarn - um NOKOlinio zusammenzunähen.  
+* Füllwatte - um NOKO in seine sportliche oder adipöse Form zu bringen.  
+  
+Als Werkzeug wird benötigt:
+  
+* **Stoffschere** für so ziemlich alles.  
+* **Stecknadeln** um die Schablone aus dem Schnittmuster zu fixieren.  
+* **Nähgarn** um die Hülle zusammen zu nähen. Die Farbe spielt keine Rolle.  
+* **Nähnadel** für Feinheiten.  
+* **Spitze Sticknadel** für den Mund und um die Filzstücke zu befestigen.  
+* **Nähmaschine** oder alternativ fleißige Hände.    
+  
 ...und weiter zur [Einkaufsliste](Einkaufsliste).
