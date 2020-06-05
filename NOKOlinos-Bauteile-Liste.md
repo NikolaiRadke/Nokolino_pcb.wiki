@@ -24,7 +24,7 @@
 **4** Tastkappen mit M2-Gewinde, 3D-geruckt UND  
 **4** M2-Senkkopf-Schrauben, 6mm 
 **2** Pins, gewinkelt  
-**2** Streifen Acrylband, 6cm
+**2** Streifen Acrylband, 6cm  
 **1** Klebepad oder etwas Montageband  
 **1** Lötfreier USB-Stecker (optional)  
 **1** Micro-USB-Schutzabdeckung (optional)  
