@@ -2,50 +2,37 @@
 
 **SEITE IST IN ARBEIT!**  
 
-Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden. Allerdings nicht nachträglich, daher sollte der geneigte Schöpfer sorgfältig wählen und **vor** dem Zusammenbau den entsprechenden Absatz genau lesen.    
+Das reicht nicht? Na gut. Nokolino kann tatsächlich erweitert werden. Allerdings nicht nachträglich, daher sollte der geneigte Schöpfer sorgfältig wählen und **vor** dem Zusammenbau den entsprechenden Absatz genau lesen.    
   
-## NOKOlino piept zum Start  
+## NOKOlino piepst nicht beim Start  
 
-Ist er jetzt an oder nicht? Einige User wünschten sich ein kurzes Signal, wenn NOKOlino nach dem Einschalten bereit ist. Dazu die **Kommentarstriche** in **Zeile 67** entfernen. Fertig. Piep.  
+Manche Nokolinohalter wollen ihn heimlich einschalten, damit Nokolino sich nicht vorher verrät. Dazu zwei **Kommentarstriche** // in **Zeile 47** hinzufügen. ATtiny neu flashen. Fertig. Nix Piep.  
   
 ## NOKOlino mit Fototransistor
 
 Idee: **Horst Friedrich**  
-Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, für die auch schon Anschlüsse auf der Platine vorgesehen sind und NOKOlino schweigt, sobald es dunkel ist.   
+Ja, das ist ja sehr lustig, Nokolino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, für die auch schon Anschlüsse auf der Platine vorgesehen sind und Nokolino schweigt, sobald es dunkel ist.   
 
 ### Benötigtes Material  
   
 * 1 Fototransistor **SFH300**  
 * 1 Widerstand **220k**  
-
-**Folgt in Kürze**  
   
-## NOKOlino reagiert im Schlaf  
+Die Platinen sind bereits vorbereitet. Der **Widerstand** wird auf die Hauptplatine gelötet, der **Fototransistor** mit etwas Abstand auf die **obere Platine**. Hinterher werden in den Stoffen entsprechend Löcher gebohrt. Die unteren Beine des Fototransistors werden mit **Kabeln** an den noch freien Anschlüssen **VCC** und **GND** gelötet.  
   
-Idee: **Thomas Stolt**  
-Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird. Dazu die Kommentarstriche in **Zeile 66** entfernen.   
+Danach muss die **Programmierung** angepasst werden, der Fototransistor muss aktiviert werden. In **Zeile 49** müsseen die Kommentarstriche entfernt werden. Soll Nokolino schimpfen, wenn sein Bauch in der Dunkelheit gedrückt wird, und das während seines wohlverdienten Schlafes, so muss dafür ebenfalls **Zeile 50** auskommentiert werden.  
   
-**Hinweis:** Wer dieses Feature nachträglich einbauen will, muss auch ein aktuelles Sprachset auf dem Modul haben! Also besser neu bespielen.     
+In **Zeile 32** kann der Fototransitor noch getuned werden. Je kleiner der Wert, desto dunkler muss es sein, bis Nokolino sich schlafen legt.  
   
-## NOKOlino kabellos  
+**Foto folgt in Kürze**  
+   
+## Nokolino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
-So ein USB-Port ist doch recht filigran. Einmal drauf getreten und NOKOlino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul** und ein in NOKOlinos Hand liegender **rastender Taster**.  
+So ein USB-Port ist doch recht filigran. Einmal drauf getreten und Nokolino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul**. 
 
-**Folgt in Kürze**
+**Folgt in Kürze.** Wurde bereits getestet und funktioniert tadellos.  
   
-## NOKOlino nachträglich bespielen  
-*Benötigt Firmware ab V2.1*  
-  
-Das war ja klar. NOKOlino sollte doch eine NOKOlina sein. Wer keine Lust hat, NOKOlino wieder mühsam zu narkotisieren und Nähte aufzutrennen, kann nun über den USB-Port mit Hilfe eines **USB-Steckers** jederzeit NOKOlinos Gehirn neu bespielen. Irgendwie gruselig.  
-  
-In den USB-Port des MP3-Moduls kann nun ein offener **USB-Stecker** gesteckt werden, an dessen D+ und D--Anschluss zwei kurze Kabel in die **davor liegenden Löcher** in der Platine gelötet werden. An der seitlichen Anschlussleiste der Platine müssen nun lediglich zwei Kabel ebenfalls von D+ und D- zu den entsprechenden Löchern des **externen USB-Ports** geführt werden. Fertig.  
-  
-Wird beim **Einschalten** gleichzeitig der **Button** gedrückt, so wird NOKOlino in den Upload-Modus versetzt (der eigentlich nichts anderes ist, als eine Endlosschleife mit gar nichts...) und das Modul wird vom Computer erkannt. Jetzt kann es neu bespielt werden. Anschließend wird NOKOlino aus- und wieder eingeschaltet und spricht eine neue Sprache.
-  
-**Bilder folgen in Kürze**  
-
 ### Und weiter... immer noch?
-
-Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen](Mitmachen).  
-
+  
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr im folgenden Kapitel [Mitmachen](Mitmachen).  
