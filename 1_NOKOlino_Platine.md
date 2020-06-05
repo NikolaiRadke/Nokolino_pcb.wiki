@@ -1,7 +1,7 @@
 # Teil 1: Platinen  
   
 Auf die Hauptplatine werden der **Sockel** für den ATtiny, das **MP3-Modul**, das **Lademodul**, die **Lautsprecheranschlüsse**, die **vier Taster** und die Anschlüsse für USB und Schalter gelötet sowie der ATtiny
-eingesetzt.
+eingesetzt. Die Platinen **V3.0** und **V3.1** unterscheiden sich nur beim MP3-Modul. 
 
 ### Teile auflöten
 
