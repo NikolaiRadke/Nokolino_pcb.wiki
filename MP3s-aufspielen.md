@@ -2,12 +2,13 @@ Nokolino ist vielseitig. Mit einem neuen Sprachset wird aus ihm eine Nokolina. O
 
 ## Was gibt es für Sprachsets?
   
-Bisher gibt es zwei. **Nokolino** und **Nokolina**. Weitere sollen folgen. Beide wurden von professionellen Schauspielkollegen eingesprochen. Nokolino ist auf dem MP3-Modul vorinstalliert. Gesprochen hat ihn **Carsten Caniglia**. Nokolina bekam von **Norma Anthes** ihre Stimme.  
+Bisher gibt es zwei. **Nokolino** und **Nokolina**. Weitere sollen folgen. Beide wurden von professionellen Schauspielkollegen eingesprochen. **Carsten Caniglia** hat ihn gesprochen bzw. gelacht und geflucht. Nokolina bekam von **Norma Anthes** ihre Stimme.  
+
 
 ![Carsten](http://www.nikolairadke.de/Nokolino/carsten.jpg)![Norma](http://www.nikolairadke.de/Nokolino/norma.jpg)  
 [Agentur Carsten](https://neidig.org/carsten-caniglia) | [Homepage Norma](http://www.norma-anthes.de/)  
   
-Weitere Sprachsets sind in Planung. Wer ein individuelles Sprachset haben möchte, kann ein professionell erstelltes bekommen. Die Kosten liegen bei 200€. 
+Weitere Sprachsets sind in Planung. Wer ein individuelles Sprachset haben möchte, kann ein professionell erstelltes bekommen. Die Kosten liegen bei 200€. Einfach eine Email an mich mit der Anfrage schicken.   
 
 ### Moment mal!
   
