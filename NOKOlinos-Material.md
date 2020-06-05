@@ -1,16 +1,16 @@
 # Benötigtes Material
 
-All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Platinen werden verschraubt oder verklebt und dann in ein Monster-Bezug eingesetzt. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKOlino ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll. 
+All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Platinen werden verschraubt oder verklebt und dann in ein Monster-Bezug eingesetzt. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob Nokolino ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll. 
 
 ## Material zum Nähen   
-![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material.png)
+![Nokolino Material](http://www.nikolairadke.de/NOKOlino_2/material.png)
 
-* Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein. 
-* Dünner Filz - um das Innenleben einzuwickeln.   
-* Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll.  
-* Sticktwist - für NOKOlinos Mund und um Augen und Nasen anzunähen.    
-* Passendes Nähgarn - um NOKOlinio zusammenzunähen.  
-* Füllwatte - um NOKO in seine sportliche oder adipöse Form zu bringen.  
+* **Fleecestoff** - ca. **20cm**, für Nokolinos Hülle. Kann ruhig etwas derber sein. 
+* **Dünner Filz** - um das Innenleben einzuwickeln.   
+* **Filzreste** - für Augen, Nase, Mund, Zähne... was auch immer Nokolino für "Deko" gekommen soll.  
+* **Sticktwist** - für Nokolinos Mund und um Augen und Nasen anzunähen.    
+* **Passendes Nähgarn** - um Nokolinio zusammenzunähen.  
+* **Füllwatte** - um Nokolino in seine sportliche oder adipöse Form zu bringen.  
   
 Als Werkzeug wird benötigt:
   
