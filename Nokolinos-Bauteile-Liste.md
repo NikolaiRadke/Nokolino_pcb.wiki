@@ -35,15 +35,15 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
   
 ### Zum Flashen das ATtiny  
   
-- Arduino (Uno, Nano,...)  
-- 1 Elko 10µF  
-- Steckbrett und Steckdrähte zum Verbinden  
-
+- **Arduino** (Uno, Nano,...).  
+- **1 Elko**, 10µF.  
+- **Steckbrett** und Steckdrähte zum Verbinden.  
+  
 ### Und natürlich...  
   
-- Schaltlitze in diversen Farben, 0,14mm²  
-- Etwas dünner Klingeldraht für das Lademodul und den USB-Stecker  
-- Netzteil, 5V 1A mit Micro-USB-Kabel
+- **Schaltlitze** in diversen Farben, 0,14mm²-  
+- **Klingeldraht** für das Lademodul und den USB-Stecker-  
+- **Netzteil**, 5V 1A mit Micro-USB-Kabel.  
   
 ### Werkzeug  
   
