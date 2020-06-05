@@ -1,7 +1,7 @@
 # Einkaufsliste  
 
-Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/schematics/NOKOlino_Einkaufsliste.pdf).
-
+Alle benötigten Monsterteile im Überblick.  
+  
 ### Technik
   
 **1** ATtiny85 oder ATtiny45.  
@@ -39,8 +39,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino_2/blob/m
 **1** Rolle Nähgarn  
 
 ### Weiteres
-  
-
+ 
 **-** Schaltlitze in diversen Farben, 0,14mm².  
 **-** Klebstoff, z.B. UHU Endfest 300, wenn die Taster nicht geschraubt werden.  
 **-** Etwas Schmirgelpapier, K80.    
