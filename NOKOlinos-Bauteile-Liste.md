@@ -9,11 +9,11 @@
 - Akku 1000mAh, 48x30x9mm
 - Lademodul TP4056-Protect  
 - Micro-USB-Buchsenplatine  
-  
-### NOKOlino  
-  
 **1** Hauptplatine V3.1 oder V3.1  
 **1** Obere Platine  
+  
+### Weitere Bauteile
+  
 **1** IC-Sockel, 8-pohlig für den ATtiny  
 **1** kleiner Kabelbinder  
 **1** Taster, rastend (Taschenlampenschalter)  
@@ -24,11 +24,14 @@
 **4** Tastkappen mit M2-Gewinde, 3D-geruckt UND
 **4** M2-Senkkopf-Schrauben, 6mm 
 **2** Pins, gewinkelt  
+**2** Streifen Acrylband, 6cm
+**1** Klebepad oder etwas Montageband  
 **1** Lötfreier USB-Stecker (optional)  
+**1** Micro-USB-Schutzabdeckung (optional)  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:    
   
-![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/nokolino_technik.jpg)
+![Nokolino Material](http://www.nikolairadke.de/NOKOlino_2/nokolino_technik.jpg)
   
 ### Zum Flashen das ATtiny  
   
@@ -39,7 +42,20 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 ### Und natürlich...  
   
 - Schaltlitze in diversen Farben, 0,14mm²  
-- Ggf. etwas starrer Draht oder 6 Stiftleistenpins für das Lademodul  
-- Netzteil, 5V 1A mit Micro-USB-Kabel.
+- Etwas starrer Draht oder 6 Stiftleistenpins für das Lademodul und den USP-Stecker  
+- Netzteil, 5V 1A mit Micro-USB-Kabel
+  
+### Werkzeug  
+  
+Zum Bau wird folgendes Werkzeug benötigt: 
+  
+* **Lötkolben** zum Auflöten der Komponenten und Kabel.  
+* **Lötzinn** zum - richtig - Löten. Gutes Lot ist täglich Brot. Boah, ist der Reim schlecht.    
+* **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
+* **Entlötpumpe** zur Fehlerkorrektur. Braucht nicht jeder, Nokolinos Erschaffer hingegen ständig.  
+* **Kleiner Kreuzschlitzschraubenzieher** (z.B. PH0 oder PH1) zum Verschrauben der Platinen und des Lautsprechers.  
+* **Optional: Multimeter** zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
+* **Optional: Helfende Hand** zum leichteren Verbauen.  
+
   
 [Hier geht es weiter](Nokolinos-Material).
