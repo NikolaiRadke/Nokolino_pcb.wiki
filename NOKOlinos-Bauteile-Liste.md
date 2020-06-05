@@ -23,6 +23,7 @@
 **4** Tastkappen, ODER
 **4** Tastkappen mit M2-Gewinde, 3D-geruckt UND
 **4** M2-Senkkopf-Schrauben, 6mm 
+**2** Pins, gewinkelt  
 **1** Lötfreier USB-Stecker (optional)  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:    
