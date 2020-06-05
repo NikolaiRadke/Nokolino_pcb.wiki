@@ -66,25 +66,27 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
   
 1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **37** definiert werden.  
 2. Die Lautstärke kann in Zeile **31**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
-3. (Optional) Eigenes Sprachset in Zeile **34** und **35** definieren. Alle MP3s sind fortlaufend nummeriert. Die Dateien für die Bauchtaste werden bei **Button_event** definiert, die weiteren Sprachdateien bei **Time_event**. Die letzte Datei ist das *Beep**.    
-4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
-5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
-6. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
-7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
-8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
+3. (Optional) Eigenes Sprachset in Zeile **34** und **35** definieren. Alle MP3s sind fortlaufend nummeriert. Die Dateien für die Bauchtaste werden bei **Button_event** definiert, die weiteren Sprachdateien bei **Time_event**. Die letzte Datei ist das *Beep*.    
+4. (Optional) Sprachintervall in Zeile **30** einstellen (10 = 10 Minuten ist voreingestellt).  
+5. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **47** deaktiviert werden.
+6. (Optional) Batteriewarnung deaktivieren in Zeile **48**.  
+7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **49** aktiviert werden.   
+8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **50** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
 9. Sketch hochladen.  
   
 ### V3.0  
   
-1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **35** definiert werden.  
-2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
-3. Voice-Set in Zeile **38** und **39** bzw. für ein eigenes Set **40** auswählen.  
-4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
-5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
-6. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
-7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
-8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
+1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **41** definiert werden.  
+2. Die Lautstärke kann in Zeile **31**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
+3. (Optional) Eigenes Sprachset in Zeile **34** und konkret in Zeile **36** und **37** definieren. Alle MP3s sind fortlaufend nummeriert. Die Dateien für die Bauchtaste werden bei **Button_event** definiert, die weiteren Sprachdateien bei **Time_event**. Die letzte Datei ist das *Beep*.    
+4. (Optional) Sprachintervall in Zeile **30** einstellen (10 = 10 Minuten ist voreingestellt).  
+5. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **50** deaktiviert werden.
+6. (Optional) Batteriewarnung deaktivieren in Zeile **51**.  
+7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **52** aktiviert werden.   
+8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **53** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
 9. Sketch hochladen.  
+  
+### Firmware flashen
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
   
