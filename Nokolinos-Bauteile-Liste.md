@@ -30,6 +30,7 @@ Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die 
 **1 Klebepad** oder etwas Montageband.  
 **1 lötfreier USB-Stecker** (optional).  
 **1 Micro-USB-Schutzabdeckung** (optional).  
+**1 Schrumpfschlauch**, 10mm oder etwas Isolierband (optional).  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:    
   
