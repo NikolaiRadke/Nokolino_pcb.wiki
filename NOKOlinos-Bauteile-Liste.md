@@ -20,8 +20,8 @@
 **4** M2-Senkkopf-Schrauben, 8mm  
 **4** M2 Muttern  
 **4** Taster mit langen Tasten   
-**4** Tastkappen, ODER
-**4** Tastkappen mit M2-Gewinde, 3D-geruckt UND
+**4** Tastkappen, ODER  
+**4** Tastkappen mit M2-Gewinde, 3D-geruckt UND  
 **4** M2-Senkkopf-Schrauben, 6mm 
 **2** Pins, gewinkelt  
 **2** Streifen Acrylband, 6cm
