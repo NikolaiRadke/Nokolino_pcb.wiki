@@ -21,4 +21,6 @@ Als Werkzeug wird benötigt:
 * **Spitze Sticknadel** für den Mund und um die Filzstücke zu befestigen.  
 * **Nähmaschine** oder alternativ fleißige Hände.    
   
+## Weiter  
+  
 ...und weiter zur [Einkaufsliste](Einkaufsliste).
