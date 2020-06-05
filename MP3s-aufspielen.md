@@ -18,18 +18,23 @@ Der Erbauer ist doch Schauspieler! Warum spricht er nicht selber was ein? Die An
   
 Die Sets bestehen aus **164** Dateien. **40** Lacher für die Taste, **123** allgemeine Pöbelleien und ein **Piep**, das kommt, wenn Nokolino eingeschaltet wird oder die Batterie zur Neige geht. Die Dateien sind durchnummeriert und heißen 001.mp3, 002.mp3 bis 164.mp3.  
   
-Wer nun eigene erstellen will, kann entweder diese 164 Dateien selber erzeugen. Wer eine andere Struktur oder Menge haben will, muss vor dem Zusammenbau die **Programmierung**, wie im nächsten [Kapitel](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Attiny) beschrieben, anpassen. **Button_wvent** definiert die Anzahl der Dateien, die beim Drücken des Knopfes abgespielt werden und **Time_event** die Nummer der letzten Datei mit zeitbasierten Kommentaren. Die darauffolgende letzte Nummer sollte stets der **Piep**-Ton sein.  
+Wer nun eigene erstellen will, kann entweder diese 164 Dateien selber erzeugen. Wer eine andere Struktur oder Menge haben will, muss vor dem Zusammenbau die **Programmierung**, wie im nächsten [Kapitel](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Attiny) beschrieben, anpassen. **Button_event** definiert die Anzahl der Dateien, die beim Drücken des Knopfes abgespielt werden und **Time_event** die Nummer der letzten Datei mit zeitbasierten Kommentaren. Die darauffolgende letzte Nummer sollte stets der **Piep**-Ton sein.  
   
 Die Dateien müssen im **MP3-Format** vorliegen. Beim **JQ8400** sollten alle Zusammen nicht mehr als **4 Megabyte** groß sein, denn mehr passt nicht auf den Speicher im Modul. Beim **JQ6500 mit 16MBit (2MB)** darf die Gesamtgröße nicht mehr als **2 Megabyte - 256kb** betragen, beim **JQ6500 mit 32Mbit (4MB)** nicht mehr als **4 Megabyte - 256kb), denn 256 kb werden für die grafische Oberfläche benötigt.  
    
-Das Modul unterstützt alle gängigen Raten von **8 - 48 kHz**. Natürlich auch Stereo, was aber bei nur einem Lautsprecher reichlich sinnlos ist. Als Bearbeitungssoftware empfehle ich stets das kostenlose [Audacity](http://www.audacity.de).  
+Beide Module unterstützt alle gängigen Raten von **8 - 48 kHz**. Natürlich auch Stereo, was aber bei nur einem Lautsprecher reichlich sinnlos ist. Als Bearbeitungssoftware empfehle ich stets das kostenlose [Audacity](http://www.audacity.de).  
 
 ## JQ8400
   
+Vor dem Zusammenbau wird das JQ8500-Modul mit Hilfe eines **Micro-USB-Kabels** direkt mit dem Computer verbunden.  Wie bei einem USB-Stick öffnet sich ein Fenster und zeigt einige Dateien an. Sind auf chinesisch und sollen Stockwerkansagen sein, was einiges über den URsprung des Modules erzählt. Diese müssen zunächst **gelöscht** werden. Anschließend kann das neue Sprachset, aber ohne Verzeichnis, nur die reinen MP3-Dateien, kopiert werden. Dabei ist die **Reihenfolge** entscheidend, 001.mp3 sollte zuerst kopiert werden, anschließend 002.mp3 usw. 
+
+Mit **Linux** und **Mac** geht das problemlos, einfach **alle Dateien markieren** und in das Fenster schieben. Bei **Windows** sieht das aber leider ganz anders aus, denn Windows hat ganz eigene Vorstellungen einer Reihenfolge, trotz eindeutiger Namensgebung. Die Dateien können entweder einzeln hinüber kopiert werden, was bei 164 MP3s herrlich beknackt ist, oder einfach ein Programm verwendet werden, was die korrekte Reihenfolge beachtet, z.B. [SmartCopyTool](https://sourceforge.net/projects/smartcopytool). Das wurde erfolgreich getestet.  
+  
+Das Aufspielen eines neuen Sprachsets wird auch in der [Anleitung](Anleitung) beschrieben.  
 
 ## JQ6500
    
-Das ältere Modul kann nicht ohne weiteres Beschrieben werden. Hier ist, je nach Betriebssystem, eine eigene Herangehensweise notwendig.  
+Das ältere Modul kann nicht ohne weiteres Beschrieben werden. Hier ist, je nach Betriebssystem, eine eigene Herangehensweise notwendig. Zunächst wird das Modul mit einem handelsüblichen **Micro-USB-Kabel** mit dem Computer verbunden.    
 
 ### Linux  
   
