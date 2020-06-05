@@ -10,7 +10,7 @@ Wer mag, kann einen Blick auf den Schaltplan werfen, um Nokolinos Funktionsweise
 [Schaltplan Nokolino V3.0](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/Nokolino_V30.pdf)  
 [Schaltplan Nokolino V3.1](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/Nokolino_V31.pdf)  
   
-**Hinweis:** Das ist die letzte Gelegenheit, ein anderes [Sprachset](Sprachset) aufzuspielen, die [Programmierung](Attiny_programmieren) anzupassen oder [Optionale Features](Optional) hinzuzufügen.  
+**Hinweis:** Das ist die letzte Gelegenheit, ein anderes [Sprachset](Sprachset) aufzuspielen, die [Programmierung](Attiny) anzupassen oder [Optionale Features](Optional) hinzuzufügen.  
   
 Lötkolben heiß? Kaffee fertig? Auf geht's!  
 [Teil 1: Platinen](Nokolino_Platinen)  
