@@ -92,4 +92,4 @@ Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kan
   
 ## Weiter  
   
-Nun wird ein Prototyp erstellt, um Nokolino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp). Naja, das gilt für das Modell mit **JQ6500**. Wer ein **JQ8400** oder keine Lust auf Steckbrettgefummel hat, kann dieses Kapitel gerne überspringen.    
+Nun wird ein Prototyp erstellt, um Nokolino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp) Naja, das gilt für das Modell mit **JQ6500**. Wer ein **JQ8400** oder keine Lust auf Steckbrettgefummel hat, kann dieses Kapitel gerne überspringen.    
