@@ -20,7 +20,7 @@ Das ist vielleicht nicht die eleganteste Lösung, aber sie funktioniert prima. W
 
 **V3.1**: Nokolinos UBS-Port mit einem Computer verbinden, den Akku anstecken und einschalten. Anstelle des *Piep* sollte sich ein Fenster mit den 164 Sprachdateien auf dem Modul öffnen.  
 
-**V3.0**: Nokolinos USB-Port mit einem Computer verbinden, den Akku anstecken, die Bauchtaste drücken, gedrückt halten und dabei einschalten. Nun sollte kein *Piep* zu hören sein. Unter **Windows** sollte nun die integrierte Oberfläche aufrufbar sein, unter **Linux** kann mit Hilfe des Tools das Modul mit ´´´/jq6500 -S´´´ angezeigt werden.  
+**V3.0**: Nokolinos USB-Port mit einem Computer verbinden, den Akku anstecken, die Bauchtaste drücken, gedrückt halten und dabei einschalten. Nun sollte kein *Piep* zu hören sein. Unter **Windows** sollte nun die integrierte Oberfläche aufrufbar sein, unter **Linux** kann mit Hilfe des Tools das Modul mit ``` ./jq6500 -s ``` angezeigt werden.  
   
 ### Vierter Taster  
   
