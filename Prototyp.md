@@ -8,7 +8,7 @@ Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. 
 * Taster  
 * JQ6500-16p  
 * Lautsprecher, 8 Ohm  
-* Spannungsquelle, 3,3V-5V  
+* Spannungsquelle, ca. 5V  
 
 ![Steckbrettnokolino](http://www.nikolairadke.de/NOKOlino_2/nokolino_prototyp.png)  
 
