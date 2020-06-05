@@ -54,7 +54,7 @@ Damit Nokolino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm**
   
 ### Akku  
   
-![Nokolino Akku](http://www.nikolairadke.de/NOKOlino_2/akku.png)  
+![Nokolino Akku](http://www.nikolairadke.de/Nokolino/akku.jpg)  
   
 Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh oder 1200mAh, damit sollte Nokolino etwa **60-70 Stunden** ohne Stromnetz überstehen. Der verwendete Akku verfügt über eine integrierte **Schutzschaltung** als Überlastungsschutz. Er wird mit seinem **Walkera-Stecker** an zwei Pins angeschlossen und an die Unterseite der Hauptplatine mit dem Klebepad geklebt. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
   
@@ -66,7 +66,7 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
   
 ### Micro-USB-Buchse
   
-![Nokolino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
+![Nokolino Ladebuchse](http://www.nikolairadke.de/Nokolino/usbport.jpg)  
   
 Über diese Buchse wird Nokolino aufgeladen. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann Nokolinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Wird Nokolino an einen Computer angeschlossen, kann ein neues Sprachset aufgespielt werden. Ab etwa **1€** kann man sie kaufen.       
   
