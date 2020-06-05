@@ -5,15 +5,16 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
 **Zeitaufwand:** Ein bis zwei Stunden.  
   
 Zunächst Nokolinos **Innenleben** mit dem entsprechend zugeschnittenen **Filz** oder **Microfleece** umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Filz oder Microfleece neigen kaum zum Pilling und schützen das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler. Klar, dass Schalter und USB-Anschluss draussen bleiben. 
-  ![Nokolinos Innenleben](http://www.nikolairadke.de/Nokolino/nokolino_innen_huelle.jpg)       
   
-Das **Schnittmuster** ausschneiden. Wer keines (mehr) hat, kann es sich [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausdrucken.  
+![Nokolinos Innenleben](http://www.nikolairadke.de/Nokolino/nokolino_innen_huelle.jpg)       
+  
+Das **Schnittmuster** [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen und danach ausschneiden. Das Testquadrat prüfen. Muster ausdrucken.  
   
 Das Muster wird nun mit Stecknadeln auf dem Stoff fixiert und dann mit **1 cm Nahtzugabe** zweimal zugeschnitten, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Der Zuschnitt sollte nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
 ![Nokolinos Hülle mit Innenleben](http://www.nikolairadke.de/Nokolino/huelle_und_innen.jpg)    
   
-Das **Gesicht** mit dem roten und weißen **Filz** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.  
+Das **Gesicht** mit **Filzstücken** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.  
   
 ![Gesicht modellieren](http://www.nikolairadke.de/Nokolino/modellieren.jpg)  
   
