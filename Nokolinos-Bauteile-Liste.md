@@ -17,7 +17,7 @@
 Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die **Tastkappen** verbunden. Die werden ineinander gesteckt und halten so die beiden Platinen zusammen. Die Tastkappen werden dabei an die obere Platine entweder **geschraubt** oder **verklebt**. Wer **Verschrauben** bevorzugt und Zugang zu einem **3D-Drucker** hat, kann sich das Modell im im Ordner [schematics](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics) herunterladen und vierfach ausdrucken. Dann jedoch werden noch **vier M2 6mm Schrauben** benötigt. Dafür gibt es aber kein Klebergeklecker.   
   
 **1 IC-Sockel**, 8-pohlig für den ATtiny.  
-**1 kleiner Kabelbinder**-  
+**1 kleiner Kabelbinder**.  
 **1 Taster**, rastend (Taschenlampenschalter).  
 **4 M2-Senkkopf-Schrauben**, 8mm.  
 **4 M2 Muttern**.  
