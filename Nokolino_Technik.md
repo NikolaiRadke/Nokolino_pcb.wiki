@@ -13,4 +13,4 @@ Wer mag, kann einen Blick auf den Schaltplan werfen, um Nokolinos Funktionsweise
 **Hinweis:** Das ist die letzte Gelegenheit, ein anderes [Sprachset](MP3s-aufspielen) aufzuspielen, die [Programmierung](Attiny) anzupassen oder [Optionale Features](Optional) hinzuzufügen.  
   
 Lötkolben heiß? Kaffee fertig? Auf geht's!  
-[Teil 1: Platinen](Nokolino_Platinen)  
+[Teil 1: Platinen](1_Nokolino_Platine)  
