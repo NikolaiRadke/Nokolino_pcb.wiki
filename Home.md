@@ -35,7 +35,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 [Liste der Bauteile](NokoOlinos-Bauteile-Liste)  
 [Benötigte Nähsachen](Nokolinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
-[MP3s aufspielen](MP3s-aufspielen)  
+[Sprachset aufspielen](MP3s-aufspielen)  
 [Der ATtiny](Attiny)  
 [Bauanleitung Prototyp](Prototyp)  
 [Bauanleitung Technik](Nokolino_Technik)  
