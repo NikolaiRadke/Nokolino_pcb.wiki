@@ -9,7 +9,7 @@
 [Liste der Bauteile](Nokolinos-Bauteile-Liste)  
 [Benötigte Nähsachen](Nokolinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
-[MP3s aufspielen](MP3s-aufspielen)  
+[Sprachset aufspielen](MP3s-aufspielen)  
 [Der ATtiny](Attiny)  
 [Bauanleitung Prototyp](Prototyp)  
 [Bauanleitung Technik](Nokolino_Technik)  
