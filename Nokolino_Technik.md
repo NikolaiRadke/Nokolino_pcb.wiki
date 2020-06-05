@@ -9,8 +9,7 @@ Die **obere Platine** dient als Schaltfläche, die auf den vier Einzeltastern au
 Wer mag, kann einen Blick auf den Schaltplan werfen, um Nokolinos Funktionsweise zu verstehen. Benötigt wird er aber nicht.  
 [Schaltplan Nokolino](https://github.com/NikolaiRadke/Nokolino/tree/master/schematics/Nokolino.pdf)  
   
-**Hinweis:** Das ist die letzte Gelegenheit, ein anderes [Sprachset](Sprachset) aufzuspielen, die [Programmierung](Attiny_programmieren) anzupassen oder [Optionale Features](Optional) hinzuzufügen, die nicht im
-Bausatz enthalten sind.  
-
+**Hinweis:** Das ist die letzte Gelegenheit, ein anderes [Sprachset](Sprachset) aufzuspielen, die [Programmierung](Attiny_programmieren) anzupassen oder [Optionale Features](Optional) hinzuzufügen.  
+  
 Lötkolben heiß? Kaffee fertig? Auf geht's!  
 [Teil 1: Platinen](Nokolino_Platinen)  
