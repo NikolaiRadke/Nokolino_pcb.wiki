@@ -4,6 +4,20 @@ Nokolino benötigt einige Module und elektronische sowie mechanische Teile, die 
 
 *Fotos: Nikolai Radke*
 
+### Platinen
+
+![Platinen](http://www.nikolairadke.de/Nokolino/platinen.jpg)
+
+Die Grundlage und Nokolinos Skelett. Auf die **linke Platine** werden die Bauteile verlötet und Kabel befestig. An die Unterseite wird der Akku angebracht. Die **rechte Platine** dient als großer Druckknopf und gleichtzeitig als Halterung für den Lautsprecher. An der Unterseite ist ein Platzhalter für einen optionalen Fototransistor, damit Nokolino seine Klappe hält, wenn es dunkel ist. Das ist aber nicht monstertypisch und deshalb optional. Ätsch.
+
+Es gibt **zwei Varianten** der **linken Platine**: Eine neue Version **V3.1** für das **JQ8400** Modul und eine ältere **V3.0** für das **JQ6500** Modul. Die Wahl der Platine hängt also von der Verfügbarkeit des MP3-Moduls ab. Prinzipiell rate, sofern nicht noch andere Module vorrätig sind, zur neuen **V3.1** Version.  
+  
+Die **obere Platine** ist bei beiden Varianten gleich.  
+  
+Es gibt drei Möglichkeiten, an die Platinen zu kommen:
+ 
+**1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen.
+
 ### ATtiny  
   
 ![ATtiny](http://www.nikolairadke.de/NOKOlino_2/attiny.png)  
