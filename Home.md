@@ -1,7 +1,5 @@
 # ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino_back.jpg)
   
-*** **Achtung, wird gerade überarbeitet.** ***  
-
 Dies ist das Wiki für Nokolino_pcb , dem Nokolino aus **gedruckten Platinen**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino_diy](https://github.com/NikolaiRadke/Nokolino_diy/wiki) wechseln. Besitzer eines **Nokolino-Bausatzes** schauen bitte in dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki).  
 
 Stand: 05.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Neues-im-Wiki)   
