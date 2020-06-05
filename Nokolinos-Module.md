@@ -16,23 +16,27 @@ Die **obere Platine** ist bei beiden Varianten gleich.
   
 Es gibt drei Möglichkeiten, an die Platinen zu kommen:
  
-**1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen.
-
+**1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen und beim Platinenhersteller der Wahl hochladen. Sollte dieser in **China** ansässig sein, darauf achten, dass die Kosten inklusive Porto unter **22€** liegen, da sonst Einfuhrsteuern und ggf. Zölle anfallen und somit Extrakosten entstehen. Wer Fragen dazu hat, kann sich gerne an mich wenden. Ansonsten bekommt man dort relativ zügig für unter 10€ schon eine Menge Platinen.  
+  
+**2. Bausatz erwerben**. Das soll in Kürze in begrenztem Umfang möglich sein. Dazu dient aber ein anderes [Repository](https://github.com/NikolaiRadke/Nokolino).  
+  
+**3. Mich fragen**. Ich habe immer ein paar Platinen vorrätig, manchmal auch komplette Bausätze. Das ist aber nicht unbedingt Sinn der Sache, daher bitte zunächst die anderen beiden Punkte versuchen.  
+  
 ### ATtiny  
   
 ![ATtiny](http://www.nikolairadke.de/NOKOlino_2/attiny.png)  
   
-Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Für NOKOlino kommen der **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM) oder der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM) in Frage. Der preisliche Unterschied liegt bei nur wenigen Cent. Die Controller gibt es ab etwa **1€**.  
+Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Für Nokolino kommen der **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM) oder der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM) in Frage. Der preisliche Unterschied liegt bei nur wenigen Cent. Die Controller gibt es ab etwa **1€**.  
 
 Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noch entsprechend angepasst werden. Außerdem benötigt er zum Flashen einen Programmierer oder wie in diesem Wiki beschrieben einen **Arduino** (Uno, Nano,...)  
 
-Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKOlino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
+Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der Nokolino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
   
 ### MP3-Modul JQ6500 für V3.0  
   
 ![JQ6500](http://www.nikolairadke.de/NOKOlino_2/mp3modul.png)  
   
-Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. Die verwendete Variante ist mit **32 MBit**, also **4 MByte** ausgestattet, um das Sprachset zu speichern. Es gibt auch Module mit weniger Speicher, also auf die Speichergröße achten! Wer Pech hat und nur eine **16 MBit**-Variante, also mit **2 MByte** zu ergattern, soll nicht verzagen, es gibt in diesem Repository auch reduzierte Sprachsets.  
+Wie auch bei Noko verrichtet im Nokolino ein **JQ6500** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. Die verwendete Variante ist mit **32 MBit**, also **4 MByte** ausgestattet, um das Sprachset zu speichern. Es gibt auch Module mit weniger Speicher, also auf die Speichergröße achten! Wer Pech hat und nur eine **16 MBit**-Variante, also mit **2 MByte** zu ergattern, soll nicht verzagen, es gibt in diesem Repository auch reduzierte Sprachsets.  
   
 Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus. Zu haben sind diese einfach anzusteuernden Module ab **2€**.  
   
@@ -62,7 +66,7 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
   
 ### Micro-USB-Buchse
   
-![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
+![Nokolino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
   
 Über diese Buchse wird Nokolino aufgeladen. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann Nokolinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Wird Nokolino an einen Computer angeschlossen, kann ein neues Sprachset aufgespielt werden. Ab etwa **1€** kann man sie kaufen.       
   
