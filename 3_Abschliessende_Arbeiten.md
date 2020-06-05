@@ -28,22 +28,22 @@ Nicht vergessen, ein vierter Taster liegt ja noch rum. Anlöten, Pins kürzen, f
   
 ### Pins kürzen und schleifen  
   
-Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die beiden für den Akku-Anschluss, das wäre töricht. Schnipp Schnapp. Dann werden sie mit dem beigefügten **Schleifpapier** behandelt.  Sie sollen nicht verschwinden, sondern nur abgerundet werden. Sollte die schicke Platine dabei Kratzer abbekommen, macht das nichts, die sieht man später nicht.    
+Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die beiden für den Akku-Anschluss, das wäre töricht. Schnipp Schnapp. Dann werden sie mit **Schleifpapier** behandelt. Sie sollen nicht verschwinden, sondern nur abgerundet werden. Sollte die schicke Platine dabei Kratzer abbekommen, macht das nichts, die sieht man später nicht.    
   
 ## Akku
   
-Der **Akku** wird mit dem **Klebepad** versehen und auf die Rückseite geklebt. Darauf achten, dass die Anschlusskabel **links** hinausgeführt werden, die Beschriftung des Akkus sollte also zu sehen sein. Ui, passt genau drauf! Die andere Seite wird mit der Platine verklebt. Es ist wichtig, dass der Akku **auf keinen Fall von Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! Aber keine Angst, das Klebepad ist dick und schützt hervorragend. Das Kabel wird vorher angeschlossen und elegant daneben drapiert.  
+Der **Akku** wird mit einem **Klebepad** oder **Montageband** versehen und auf die Rückseite geklebt. Darauf achten, dass die Anschlusskabel **links** hinausgeführt werden, die Beschriftung des Akkus sollte also zu sehen sein. Ui, passt genau drauf! Die andere Seite wird mit der Platine verklebt. Es ist wichtig, dass der Akku **auf keinen Fall von Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! Aber keine Angst, Klebepad und Montageband sind dick und schützen hervorragend. Das Kabel wird vorher angeschlossen und elegant daneben drapiert.  
   
 ![Akku aufkleben](http://www.nikolairadke.de/Nokolino/akku_aufkleben.jpg)  
   
-Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. Die beiden Streifen **Acrylband** kommen genau hier rüber und sorgen dafür, dass sie später nicht spürbar sind.  
+Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. Zwei Streifen **Acrylband** kommen genau hier rüber und sorgen dafür, dass sie später nicht spürbar sind. Auch selbstklebendes **Moosgummi** hat sich bewährt.    
     
 ## Und zuklappen!  
   
-Damit aus dem innenleben ein attraktiver, platzsparender Technik-Burger wird, kommen zum Abschluss die 3D-gedruckten **Tasterkappen** auf die Taster. Sollten sie ein bisschen zu viel Spiel haben - manche Taster variieren im Durchmesser leicht (tatsächlich die Taster, nicht die Kappen!) - Können sie leicht mit der Zange etwas zusammengegrückt werden.  
+Damit aus dem innenleben ein attraktiver, platzsparender Technik-Burger wird, kommen zum Abschluss die 3D-gedruckten **Tasterkappen** auf die Taster. Sollten sie ein bisschen zu viel Spiel haben - manche Taster variieren im Durchmesser leicht (tatsächlich die Taster, nicht die Kappen!) - Können sie leicht mit der Zange etwas zusammengegrückt werden. Zu guter Letzt wird die obere Platine aufgelegt, dabei darauf achten, dass die Kabel ordentlich geführt werden, und die Platine mit den **M2 6mm-Schrauben** in die Taster geschraubt.  
 
-Zu guter Letzt wird die obere Platine aufgelegt, dabei darauf achten, dass die Kabel ordentlich geführt werden, und die Platine mit den **M2 6mm-Schrauben** in die Taster geschraubt.  
-  
+Wer keine gedruckten Tastkappen hat und auf die **Klebevariante** angewiesen ist, bestückt die **Taster** mit den **Kappen** und versieht jeweils einen Tropfen Klebstoff. Die Platine wird auf die **obere Platine** gelegt und beschwert, damit die Kappen der Taster mit der Platine fest verklebt sind. Das ist etwas fummelig, da der Akku nicht plan ist, geht aber auch mit einer Klemmzwinge. Ein schweres Buch sollte reichen. Erst nach Aushärten des Klebers die Beschwerung abnehmen. 
+    
 ![Nokolinos Innenleben](http://www.nikolairadke.de/Nokolino/nokolino_innen.jpg)  
   
 Der Clou ist - dank der Kappen kann des Innenleben wieder aufgeklappt werden, sollte mal etwas kaputt gehen. Nachhaltig gedacht, nicht wahr?  
