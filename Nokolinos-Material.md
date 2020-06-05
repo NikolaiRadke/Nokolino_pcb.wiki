@@ -3,7 +3,7 @@
 All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Platinen werden verschraubt oder verklebt und dann in ein Monster-Bezug eingesetzt. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob Nokolino ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll. 
 
 ## Material zum Nähen   
-![Nokolino Material](http://www.nikolairadke.de/Nokolino/Nokolino_huelle.jpg)
+![Nähsachen](http://www.nikolairadke.de/Nokolino/nokolino_huelle1.jpg)
 
 * **Fleecestoff** - ca. **20cm**, für Nokolinos Hülle. Kann ruhig etwas derber sein. 
 * **Dünner Filz** - um das Innenleben einzuwickeln.   
