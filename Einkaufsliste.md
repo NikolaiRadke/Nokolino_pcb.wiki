@@ -7,7 +7,7 @@ Alle benötigten Monsterteile im Überblick.
 **1** ATtiny85 oder ATtiny45.  
 **1** Arduino (UNO, Nano,...).  
 **1** Elko 10µF.  
-**1** MP3-Modul JQ8400-10p ODER, wenn nicht vorhanden, 
+**1** MP3-Modul JQ8400-10p ODER, wenn nicht vorhanden,  
 **1** MP3-Modul JQ6500-16p 32MBit, ungern 16MBit.      
 **1** Lautsprecher 8Ohm, rechteckig, ca. 20x40mm.  
 **1** Akku, ca 1000-1200mAh.   
