@@ -9,8 +9,8 @@
 - Akku 1000mAh, 48x30x9mm
 - Lademodul TP4056-Protect  
 - Micro-USB-Buchsenplatine  
-**1** Hauptplatine V3.1 oder V3.1  
-**1** Obere Platine  
+- Hauptplatine V3.1 oder V3.1  
+- Obere Platine  
   
 ### Weitere Bauteile
   
