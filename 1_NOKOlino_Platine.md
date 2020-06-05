@@ -31,5 +31,6 @@ Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch di
   
 Richtig, neben dem MP3-Modul ist ein Platzhalter für einen **220kOhm-Widerstand**. Und unterhalb der Schalter-Lötstellen sind zwei weitere Pads für **VCC** und **GND**. Diese stellen sind für den **optionalen Lichtsensor** vorgesehen und können getrost ignoriert werden. Das gleiche gilt auch für die bedsen Lötstellen **SFH300** an der **oberen Platine**. Wer Nokolino mit einem Fotosensor ausstatten möchte, schaut im Kapitel [Optionale Features](Optional) vorbei.  
   
-## Und weiter
-Nun soll Nokolino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](Nokolino_Stromversorgung).
+## Und weiter  
+  
+Nun soll Nokolino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](2_Nokolino_Stromversorgung).
