@@ -42,7 +42,7 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 ### Und natürlich...  
   
 - Schaltlitze in diversen Farben, 0,14mm²  
-- Etwas starrer Draht oder 6 Stiftleistenpins für das Lademodul und den USP-Stecker  
+- Etwas dünner Klingeldraht für das Lademodul und den USB-Stecker  
 - Netzteil, 5V 1A mit Micro-USB-Kabel
   
 ### Werkzeug  
