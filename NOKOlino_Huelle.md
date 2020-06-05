@@ -1,8 +1,10 @@
 # Bauanleitung Monster
 
-NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wiederum dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/) angelehnt ist. Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich, alles ist NOKO und alles ist NOKOlino, nur eben kleiner. Viel Spaß beim Kreativsein.  
+Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wiederum dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/) angelehnt ist. Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich. Viel Spaß beim Kreativsein.  
   
-**Zeitaufwand:** 2 Stunden.  
+**Zeitaufwand:** Ein bis zwei Stunden.  
+  
+Zunächst Nokolinos **Innenleben** mit dem entsprechend zugeschnittenen **Filz** oder **Microfleece** umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Filz oder Microfleece neigen kaum zum Pilling und schützen das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler. Klar, dass Schalter und USB-Anschluss draussen bleiben. 
   
 **1.** NOKOlinos Innenleben mit dünnem Filz umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet NOKOlino unentwegt, was den kleinen Racker zu einem Alptraum machen würde.    
   
