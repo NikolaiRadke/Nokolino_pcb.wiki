@@ -47,4 +47,4 @@ Alle benötigten Monsterteile im Überblick.
   
 ## Weiter  
   
-Alles zur Hand? Nein? Noch nicht? Macht nichts, denn Angefangen wird mit dem [ATtiny](Attiny).
+Alles zur Hand? Nein? Noch nicht? Macht nichts, denn Angefangen wird mit dem [Sprachset](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/MP3s-aufspielen).
