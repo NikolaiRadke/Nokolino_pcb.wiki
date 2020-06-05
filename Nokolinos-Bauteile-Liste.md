@@ -1,4 +1,4 @@
-# Liste der Bauteile für das Innenleben
+# Benötigte Bauteile für das Innenleben
 
 ### Module
 
@@ -14,20 +14,20 @@
   
 ### Weitere Bauteile
   
-**1** IC-Sockel, 8-pohlig für den ATtiny  
-**1** kleiner Kabelbinder  
-**1** Taster, rastend (Taschenlampenschalter)  
-**4** M2-Senkkopf-Schrauben, 8mm  
-**4** M2 Muttern  
-**4** Taster mit langen Tasten   
-**4** Tastkappen, ODER  
-**4** Tastkappen mit M2-Gewinde, 3D-geruckt UND  
-**4** M2-Senkkopf-Schrauben, 6mm   
-**2** Pins, gewinkelt  
-**2** Streifen Acrylband, 6cm  
-**1** Klebepad oder etwas Montageband  
-**1** Lötfreier USB-Stecker (optional)  
-**1** Micro-USB-Schutzabdeckung (optional)  
+**1 IC-Sockel**, 8-pohlig für den ATtiny.  
+**1 kleiner Kabelbinder**-  
+**1 Taster**, rastend (Taschenlampenschalter).  
+**4 M2-Senkkopf-Schrauben**, 8mm.  
+**4 M2 Muttern**.  
+**4 Taster** mit langen Tasten.   
+**4 Tastkappen**, ODER  
+**4 Tastkappen mit M2-Gewinde**, 3D-geruckt UND  
+**4 M2-Senkkopf-Schrauben**, 6mm (empfohlen).   
+**2 Pins**, gewinkelt.  
+**2 Streifen Acrylband**, 6cm.  
+**1 Klebepad** oder etwas Montageband.  
+**1 lötfreier USB-Stecker** (optional).  
+**1 Micro-USB-Schutzabdeckung** (optional).  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:    
   
