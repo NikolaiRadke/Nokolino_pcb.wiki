@@ -56,11 +56,25 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
   
 Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
   
-### Nokolino-Firmware flashen
+## Nokolino-Firmware flashen
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird zunächst **Nokolino.ino**, je nach Platine und MP3-Modul, in der IDE geöffnet.
   
-Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Es muss nur wenig eingestellt werden:
+Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Es muss nur wenig eingestellt werden.
+  
+### V3.1  
+  
+1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **37** definiert werden.  
+2. Die Lautstärke kann in Zeile **31**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
+3. (Optional) Eigenes Sprachset in Zeile **34** und **35** definieren. Siehe [hier](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/mp3).   
+4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
+5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
+6. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
+7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
+8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
+9. Sketch hochladen.  
+  
+### V3.0  
   
 1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **35** definiert werden.  
 2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
