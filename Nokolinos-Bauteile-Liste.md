@@ -59,6 +59,7 @@ Zum Bau wird folgendes Werkzeug benötigt:
 * **Kleiner Kreuzschlitzschraubenzieher** (z.B. PH0 oder PH1) zum Verschrauben der Platinen und des Lautsprechers.  
 * **Optional: Multimeter** zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
 * **Optional: Helfende Hand** zum leichteren Verbauen.  
-
   
-[Hier geht es weiter](Nokolinos-Material).
+## Weiter
+  
+Huch. Ja richtig. [Hier geht es weiter](Nokolinos-Material).
