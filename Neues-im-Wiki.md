@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2020
   
+* **05.06.2020** Die Überarbeitung ist fertig! Nokolino ist wieder uptodate!  
 * **03.06.2020** Das Repository und das Wiki werden überarbeitet.  
 
 ## 2019  
