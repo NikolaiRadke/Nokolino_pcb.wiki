@@ -92,5 +92,4 @@ Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kan
   
 ## Weiter  
   
-Als nächstes wird das MP3-Modul bespielt. Wie das geht, wird im [nächsten Kapitel](MP3s-aufspielen) beschrieben.
-
+Nun wird ein Prototyp erstellt, um Nokolino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp)  
