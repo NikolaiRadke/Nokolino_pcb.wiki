@@ -4,11 +4,11 @@
 
 Das reicht nicht? Na gut. Nokolino kann tatsächlich erweitert werden. Allerdings nicht nachträglich, daher sollte der geneigte Schöpfer sorgfältig wählen und **vor** dem Zusammenbau den entsprechenden Absatz genau lesen.    
   
-## NOKOlino piepst nicht beim Start  
+## Nokolino piepst nicht beim Start  
 
 Manche Nokolinohalter wollen ihn heimlich einschalten, damit Nokolino sich nicht vorher verrät. Dazu die zwei **Kommentarstriche** //, wie im Kapitel [ATtiny](Attiny) beschrieben.  
   
-## NOKOlino mit Fototransistor
+## Nokolino mit Fototransistor
 
 Idee: **Horst Friedrich**  
 Ja, das ist ja sehr lustig, Nokolino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, für die auch schon Anschlüsse auf der Platine vorgesehen sind und Nokolino schweigt, sobald es dunkel ist.   
