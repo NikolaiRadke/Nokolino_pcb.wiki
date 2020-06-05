@@ -24,7 +24,7 @@
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:    
   
-![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material_innen.png)
+![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/nokolino_technik.jpg)
   
 ### Zum Flashen das ATtiny  
   
