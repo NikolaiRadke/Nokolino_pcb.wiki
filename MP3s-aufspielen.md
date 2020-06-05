@@ -46,14 +46,14 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
 5. Mit dem Kommando ``` ./jq6500 -S ``` zeigt das Tool die Speichergröße an.  
 6. Die MP3s mit einem der folgenden Kommandos aufspielen:  
-  ``` ./jq6500 -W ../mp3/male/mp3_32MBit/* ``` (32 MBit, männlich)   
-  ``` ./jq6500 -W ../mp3/female/mp3_32MBit/* ``` (32 MBit, weiblich)   
-  ``` ./jq6500 -W ../mp3/male/mp3_16MBit/* ``` (16 MBit, männlich)   
-  ``` ./jq6500 -W ../mp3/female/mp3_16MBit/* ``` (16 MBit, weiblich)   
+  ``` ./jq6500 -W ../mp3/Nokolino/4MB/* ``` (32 MBit, männlich)   
+  ``` ./jq6500 -W ../mp3/Nokolina/4MB/* ``` (32 MBit, weiblich)   
+  ``` ./jq6500 -W ../mp3/Nokolino/2MB/* ``` (16 MBit, männlich)   
+  ``` ./jq6500 -W ../mp3/Nokolino/2MB/* ``` (16 MBit, weiblich)   
 
 ### Windows  
   
-Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
+Hier ergibt sich eine Besonderheit: Sobald Nokolino eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
 1. Zweiten Tabulator anwählen.  
 2. Den Knopf rechts drücken.  
 3. Im Auswahlmenü das Quellverzeichnis und anschließend die MP3s zum Aufspielen wählen.  
