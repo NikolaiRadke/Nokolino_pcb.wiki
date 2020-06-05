@@ -18,7 +18,7 @@ Alle benötigten Monsterteile im Überblick.
 **1** IC-Sockel, 8-pohlig für den ATtiny.  
 **1** Schalter, rastend, Taschenlampenschalter.    
 **4** Taster mit langen Tasten.   
-**4** Tastkappen ODER
+**4** Tastkappen ODER  
 **4** Tastkappen, 3D gedruckt mit M2-Gewinde UND  
 **4** M2 Senkkopfschauben, 6mm.   
 **1** Netzteil, USB, 5V 1A.  
