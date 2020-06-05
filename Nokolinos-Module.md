@@ -14,7 +14,7 @@ Es gibt **zwei Varianten** der **linken Platine**: Eine neue Version **V3.1** f�
   
 Die **obere Platine** ist bei beiden Varianten gleich.  
   
-Es gibt drei Möglichkeiten, an die Platinen zu kommen:
+Es gibt **drei Möglichkeiten**, an die Platinen zu kommen:
  
 **1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen und beim Platinenhersteller der Wahl hochladen. Sollte dieser in **China** ansässig sein, darauf achten, dass die Kosten inklusive Porto unter **22€** liegen, da sonst Einfuhrsteuern und ggf. Zölle anfallen und somit Extrakosten entstehen. Wer Fragen dazu hat, kann sich gerne an mich wenden. Ansonsten bekommt man dort relativ zügig für unter 10€ schon eine Menge Platinen.  
   
