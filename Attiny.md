@@ -90,5 +90,7 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
   
+## Weiter  
+  
 Als nächstes wird das MP3-Modul bespielt. Wie das geht, wird im [nächsten Kapitel](MP3s-aufspielen) beschrieben.
 
