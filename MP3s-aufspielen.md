@@ -1,6 +1,11 @@
 # MP3s aufspielen
 
 Nun werden die Sprachdateien auf das Modul geladen. Der geneigte Schöpfer hat die Wahl zwischen einem männlichen Sprachset im Verzeichnis [mp3/male](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/mp3/male/) oder einem weiblichen Sprachset im Verzeichnis [mp3/female](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/mp3/female/).  
+
+## JQ8400
+  
+
+## JQ6500
   
 ### Linux  
   
