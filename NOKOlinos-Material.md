@@ -1,15 +1,7 @@
 # Benötigtes Material
 
-All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Platinen werden verklebt und dann in ein Monster-Bezug eingesetzt. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKOlino ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll. 
+All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Platinen werden verschraubt oder verklebt und dann in ein Monster-Bezug eingesetzt. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKOlino ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll. 
 
-## Innenleben   
-    
-Für den Zusammenbau werden folgende Dinge benötigt:  
-* Montageband  
-* Klebstoff (z.B. UHU endfest 300)   
-* Etwas Schleifpapier  
-* Optional: Schrumpfschlauch oder Isolierband  
-  
 ## Material zum Nähen   
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino_2/material.png)
 
