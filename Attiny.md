@@ -66,7 +66,7 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
   
 1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **37** definiert werden.  
 2. Die Lautstärke kann in Zeile **31**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
-3. (Optional) Eigenes Sprachset in Zeile **34** und **35** definieren. Siehe [hier](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/mp3).   
+3. (Optional) Eigenes Sprachset in Zeile **34** und **35** definieren. Alle MP3s sind fortlaufend nummeriert. Die Dateien für die Bauchtaste werden bei **Button_event** definiert, die weiteren Sprachdateien bei **Time_event**. Die letzte Datei ist das *Beep**.    
 4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
 5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
 6. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
