@@ -6,7 +6,7 @@ All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Plati
 ![Nähsachen](http://www.nikolairadke.de/Nokolino/nokolino_huelle1.jpg)
 
 * **Fleecestoff** - ca. **20cm**, für Nokolinos Hülle. Kann ruhig etwas derber sein. 
-* **Dünner Filz** - um das Innenleben einzuwickeln.   
+* **Microfleece oder dünner Filz** - um das Innenleben einzuwickeln.   
 * **Filzreste** - für Augen, Nase, Mund, Zähne... was auch immer Nokolino für "Deko" gekommen soll.  
 * **Sticktwist** - für Nokolinos Mund und um Augen und Nasen anzunähen.    
 * **Passendes Nähgarn** - um Nokolinio zusammenzunähen.  
