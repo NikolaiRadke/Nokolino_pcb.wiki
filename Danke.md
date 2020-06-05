@@ -17,7 +17,7 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 * **Horst Friedrich** - für die Phototransistor-Idee.
 * **Daniel Bachfeld (Make:)** - für die kabellose QI-Idee.
-* **Thomas Stolt** - für Fehlerkorrekturen und NOKOlino_2.  
+* **Thomas Stolt** - für Fehlerkorrekturen und Platinenentwürfe.   
 * **"Nickneck"** - für das "Übersetzen" des JQ6500 Uploaders.  
 * **Reinhard Max** - für das Upload-Tool und das Rettungs-Tool.  
 
@@ -29,6 +29,6 @@ Verwendete Ressourcen:
 - **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
 - **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
 
-Zum Schluss auch an den **Heise-Verlag** für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem Noko schon viel Verbreitung erfahren hatte und NOKOlino daher nicht fehlen darf: [Nokolino im Make-Magazin](Nokolino-Make)  
+Zum Schluss auch an den **Heise-Verlag** für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem Noko schon viel Verbreitung erfahren hatte und Nokolino daher nicht fehlen darf: [Nokolino im Make-Magazin](Nokolino-Make)  
 
 **Vielen Dank!**  
