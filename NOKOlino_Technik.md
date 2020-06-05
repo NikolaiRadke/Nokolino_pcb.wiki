@@ -1,6 +1,6 @@
 # Bauanleitung Technik
   
-NOKOlinos Innenleben besteht im Wesentlichen aus einem Stapel von zwei Platinen und dem Akku. Innerhalb einer Stunde sollte alles gelötet sein, in einer weiteren Stunde sollte sich NOKOlino zusammenbauen lassen.
+Nokolinos Innenleben besteht im Wesentlichen aus einem Stapel von zwei Platinen und dem Akku. Innerhalb einer Stunde sollte alles gelötet sein, in einer weiteren Stunde sollte sich Nokolino zusammenbauen lassen.
   
 ![NOKOlino innen](http://www.nikolairadke.de/NOKOlino_2/nokolino_innen.png)  
 
