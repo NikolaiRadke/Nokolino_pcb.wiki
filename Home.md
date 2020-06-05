@@ -37,7 +37,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 [Einkaufsliste](Einkaufsliste)  
 [Sprachset aufspielen](MP3s-aufspielen)  
 [Der ATtiny](Attiny)  
-[Bauanleitung Prototyp mit JQ6500](Prototyp)  
+[Prototyp mit JQ6500](Prototyp)  
 [Bauanleitung Technik](Nokolino_Technik)  
 [Teil 1: Platinen](1_Nokolino_Platine)  
 [Teil 2: Stromversorgung](2_Nokolino_Stromversorgung)  
