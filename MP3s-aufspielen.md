@@ -70,5 +70,5 @@ Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter 
 Das ist kein Problem. Allerdings wird ein fertiger NOKOlino durch den USB-Port des MP3-Moduls mit Strom versorgt und kann so nicht beschrieben werden. Dazu muss vorher der **ATtiny** aus dem **Sockel** genommen werden. Außerdem sollte dann der **Taster** vor dem Modul noch nicht eingelötet sein, da es sonst nur ein Winkel-USB-Stecker verwendet werden kann.    
 
 ### Das Modul ist beschrieben. Und nun?
-
-Nun wird ein Prototyp erstellt, um NOKOlino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp)  
+ 
+Jetzt muss der ATtiny mit Software versehen werden. Das wird [hier gezeigt](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Attiny).
