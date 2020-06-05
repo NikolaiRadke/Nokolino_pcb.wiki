@@ -1,27 +1,33 @@
 # Teil 2: Stromversorgung  
   
-NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Ein Step-Up, wie bei NOKO braucht NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
+Nokolino stillt seinen Hunger mit einem **1000-1200mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Einen Step-Up, wie bei Noko, braucht Nokolino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt Nokolino etwa ein bis zwei Stunden vorher, bei 3,5V, mit einem *Piep*.  
 
-### USB-Port und Schalter  
+### USB-Port
 
-Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Mit gutem Zwei-Komponentenkleber hält das für immer, braucht aber auch 12 Stunden zum Aushärten. Mit schnellklebendem Zwei-Komponentenkleber dauert das ganze nur 20 Minuten, hält aber ähnlich gut. Eine Frage der verfügbaren Zeit. Aufpassen, dass kein Klebstoff in den Port und in den Schalter kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken. Beim Fixieren für die Wartezeit darauf achten, dass der Schalter nicht gequetscht wird.    
-
-![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino_2/schalter.png)  
-
-Die **Schalterkabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt und an den mittleren und einen der äußeren Pins gelötet am Schalter, je nach gewünschter Einschaltstellung. Die anderen Enden kommen an der Platine an die **On/Off**-Pins, welches Kabel wo liegt, ist dabei unwichtig. Anschließend werden noch **USB+** und **USB-** der Platine an, je nach Ausführung, **VIN** oder **VBUS** (was auch immer das bedeutet) und **GND** angelötet. 
-
-Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
+Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt. Die **vier USB-Kabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt. Dann wird **USB+** an **VBUS** (was auch immer das bedeutet), **USB-** and **GND**, **D+** and **D+** und schließlich **D-** an **D-** gelötet. 
   
+![USB Port](http://www.nikolairadke.de/Nokolino/usb.jpg)  
+  
+Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschützt werden. Wer keinen Heißluftfön zur Hand hat, kann auch Isolierband nehmen, auch Tesafilm geht. Aber auch ohne diesen Schutz hat sich Nokolino dank Füllwatte als seeehr robust erwiesen.  
+  
+### Schalter
+
+Beide **On/Off-Kabel** werden so weit gekürzt, dass sie in die **rechte Pfote** des Monsters reichen, lieber etwas mehr, dann mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
+  
+![Schalter](http://www.nikolairadke.de/Nokolino/schalter.jpg)  
+ 
 ### Akku
 
-Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
+Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werden die beiden **gewinkelten Pins** auf der Unterseite der Platine angebracht. Keine Sorge, wenn sie etwas schief werden sollten, sie sind biegsam. An diese Winkel kommt der **Stecker des Akkus**. Ja, nur Mut. **Rot** an **+** und **Schwarz** an **-**. Dabei aber nicht die Pins berühren, Akkus mögen keine Kurzschlüsse!    
   
-![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_anschluss.png)  
+![Nokolino Akku](http://www.nikolairadke.de/Nokolino/akku_pins.jpg)  
 
-**Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben.  
+## Zeit für einen Test  
   
-### Und weiter
+Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Sockel, der **Punkt** auf dem Chip muss rechts unten bei der **Kerbe** des Sockels liegen. Und nun: **Einschalten**, ein paar Sekunden warten (niemand ist sofort wach!), Nokolino sollte jetzt ein *Piep* von sich geben. 
+  
+## Und weiter
 
-Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
-  
+Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für laden oder blau für aufgeladen. **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben. Du bist fast fertig, Nokolino! 
+    
 Es geht zu [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
