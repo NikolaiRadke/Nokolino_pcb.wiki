@@ -6,7 +6,7 @@ Das reicht nicht? Na gut. Nokolino kann tatsächlich erweitert werden. Allerding
   
 ## NOKOlino piepst nicht beim Start  
 
-Manche Nokolinohalter wollen ihn heimlich einschalten, damit Nokolino sich nicht vorher verrät. Dazu zwei **Kommentarstriche** // in **Zeile 47** hinzufügen. ATtiny neu flashen. Fertig. Nix Piep.  
+Manche Nokolinohalter wollen ihn heimlich einschalten, damit Nokolino sich nicht vorher verrät. Dazu die zwei **Kommentarstriche** //, wie im Kapitel [ATtiny](Attiny) beschrieben.  
   
 ## NOKOlino mit Fototransistor
 
