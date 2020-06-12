@@ -17,7 +17,7 @@ Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der H
     
 Zur Zeit ist ein **komplettes Set** inklusive Werkzeug und Online-Workshop beim **Heise-Verlag** erhältlich: [Maker Faire](https://maker-faire.de/workshops/bauset-workshops/)  
   
-Wer fragen zu den Platinen hat, kann sich gerne an mich wenden.  
+Wie man sonst an die Platinen kommt, wird im Wiki erklärt. Wer es nicht abwarten kann, schaut [hier](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Nokolinos-Module). Bei weiteren Fragen zu den Platinen kann mich der geneigte Monsterbauer gerne kontaktieren.  
   
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Struktur und auch Texte ähneln dem Noko-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Nokolino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
