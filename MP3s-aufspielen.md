@@ -76,7 +76,7 @@ Als heitere Idee fehlt auf etlichen Modulen die Oberfläche. Sie manuell im Inte
 **2**. Wer Zugang zu einem **Linux**-System hat, kann mit dem Linux-Tool ganz einfach die Oberfläche, sogar in englischer Übersetzung aufspielen. Das geht mit dem Kommando ``` ./jq6500 -X```.  
   
 ### Mac
-Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
+Das konnte ich mangels Mac leider noch nicht testen, sollte aber wie unter **Linux** ablaufen.
 
 ### Ich kann mich nicht entscheiden... ich möchte das Modul später beschreiben!  
 Das ist kein Problem. Dazu sollte dann der **Taster** vor dem Modul noch nicht eingelötet sein, da es sonst nur ein Winkel-USB-Stecker verwendet werden kann. Nokolino kann auch nach dem Zusammennähen beschrieben werden, dann aber muss der optionale USB-Stecker mitverbaut werden. Wie das dann geht, wird in der [Anleitung](Anleitung) beschrieben.        
