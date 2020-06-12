@@ -16,7 +16,7 @@ Die **obere Platine** ist bei beiden Varianten gleich.
   
 Es gibt **drei Möglichkeiten**, an die Platinen zu kommen:
  
-**1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen und beim Platinenhersteller der Wahl hochladen. Sollte dieser in **China** ansässig sein, darauf achten, dass die Kosten inklusive Porto unter **22€** liegen, da sonst Einfuhrsteuern und ggf. Zölle anfallen und somit Extrakosten entstehen. Wer Fragen dazu hat, kann sich gerne an mich wenden. Ansonsten bekommt man dort relativ zügig für unter 10€ schon eine Menge Platinen.  
+**1. Selber bestellen**. Dazu die entsprechenden [Gerberdateien](https://github.com/NikolaiRadke/Nokolino_pcb/tree/master/schematics/gerber) herunterladen und beim Platinenhersteller der Wahl hochladen. Sollte dieser in **China** ansässig sein, darauf achten, dass die Kosten inklusive Porto unter **22€** liegen, da sonst Einfuhrsteuern und ggf. Zölle anfallen und somit Extrakosten entstehen. Wer Fragen dazu hat, kann sich gerne an mich wenden. Ansonsten bekommt man dort innerhalb von etwa **zwei Wochen** für unter 10€ schon eine Menge Platinen.  
   
 In Deutschland empfehle ich [Aisler](https://aisler.net/Monstermaker). Hier bekommt man hochwertige Platinen etwas teuerer, aber immer noch günstig in etwa drei Tagen. Drei Nokolino-Sätze, also drei obere und drei untere Platinen, kosten inklusive Porto etwa **38€**. Das ist fair!    
   
