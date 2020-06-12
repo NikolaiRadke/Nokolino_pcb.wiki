@@ -4,7 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2020
   
-* **12.06.2020** Platinen können nun in meine Repository bei [Aisler](https://aisler.net/Monstermaker) bestellt werden.  
+* **12.06.2020** Platinen können nun in meine Repositories bei [Aisler](https://aisler.net/Monstermaker) bestellt werden.  
 * **05.06.2020** Die Überarbeitung ist fertig! Nokolino ist wieder up-to-date!  
 * **03.06.2020** Das Repository und das Wiki werden überarbeitet.  
 
