@@ -28,7 +28,7 @@ Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt w
 
 ### Was kann man also mit ihm machen??
   
-Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen!  
+Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen! Nokolino taug aber auch als **Spielwerk**: Einfach ein Lied auf das Modul laden und das Innenleben in ein ausgedientes Stofftier stecken - fertig. Oder anstelle eines Sprachsets ein paar **Grüße** für die Liebsten (oder weniger nette Grüße für die weniger Lieben) aufnehmen - Nokolino spielt sie dann auf Knopfdruck eines der Reihengfolge nach ab.  
 
 ### Anleitung
   
