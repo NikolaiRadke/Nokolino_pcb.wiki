@@ -3,7 +3,8 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino_pcb/blob/master/NEWS.md)  
 
 ## 2020
-  
+
+* **27.06.2020** Alte V2.1 Bausätze von den Maker Faires 2018 werden wieder unterstützt.  
 * **25.06.2020** Der Spielwerkmodus wurde verbessert und das Wiki angepasst.  
 * **23.06.2020** Der Bausatz ist im heise shop erhältlich!  
 * **12.06.2020** Platinen können nun in meinen Repositories bei [Aisler](https://aisler.net/Monstermaker) bestellt werden.  
