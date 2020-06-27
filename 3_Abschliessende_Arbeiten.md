@@ -4,7 +4,7 @@ Nokolino ist erwacht - herrlich! Jetzt kommen noch ein paar Kleinigkeiten und er
 
 ### USB-Stecker
   
-Damit Nokolino ein neues Sprachset bekommen kann, muss der USB-Port des MP3-Moduls mit der Platine verbunden werden. Wer dafür keinen Bedarf hat, kann diesen Teil überspringen.  
+Damit Nokolino ein neues Sprachset bekommen kann, muss der USB-Port des MP3-Moduls mit der Platine verbunden werden. Wer dafür keinen Bedarf hat, kann diesen Teil überspringen. Wer noch einen alten **V2.1** Bausatz hat, z.B. von einer MAker Faire 2018, muss diesen Schritt überspringen.    
   
 Die notwendigen Datenkabel wurden bereits zum kleinen grünen USB-Anschluss nach draußen gelegt. Die meisten USB-Stecker sindt derart fummelig, dass es für Sterbliche fast zu schwer ist, sie zu verlöten. Daher soll Nokolino einen **lötfreier USB-Stecker** bekommen. Davon wird nur der Stecker selber benötigt, das Metallteil kann umweltgerecht entsorgt oder als Modeschmuck zum Upcycling freigegeben werden.  
 
