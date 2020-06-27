@@ -96,9 +96,6 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
 7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
 8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
 9. Sketch hochladen.  
-
-  
-Besitzter eines alten Bausatzes brauchen nichts 
   
 ### Firmware flashen
   
