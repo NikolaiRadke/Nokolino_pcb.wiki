@@ -1,4 +1,6 @@
-Nokolino ist vielseitig. Mit einem neuen Sprachset wird aus ihm eine Nokolina. Oder etwas ganz anderes. Wie Sprachsets auf den Nokolino kommen und was es mit den Sprachsets auf sich hat, wird hier beschrieben. 
+Nokolino ist vielseitig. Mit einem neuen Sprachset wird aus ihm eine Nokolina. Oder etwas ganz anderes. Wie Sprachsets auf den Nokolino kommen und was es mit den Sprachsets auf sich hat, wird hier beschrieben.  
+  
+**Hinweis:** Besitzer eines alten **V2.1** Bausatztes von einer Maker Faire 2018 haben ein **JQ6500** mit **16MBit**, also **2MByte**.  
 
 ## Was gibt es für Sprachsets?
   
