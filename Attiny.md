@@ -85,6 +85,20 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
 7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **52** aktiviert werden.   
 8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **53** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
 9. Sketch hochladen.  
+
+### V2.1  
+  
+1. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
+2. (Optional) Eigenes Sprachset in Zeile **50** und konkret in Zeile **51** und **52** definieren. Die Dateien für die Bauchtaste werden bei **Button_event** definiert, die weiteren Sprachdateien bei **Time_event**.
+3. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).  
+4. (Optional) Nokolino sagt Piep beim Starten. Das kann in Zeile **67** deaktiviert werden.
+5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
+7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er in Zeile **65** aktiviert werden.   
+8. (Optional) Soll Nokolino meckern, wenn es dunkel ist, kann das in Zeile **66** aktiviert werden. Das geht freilich nur mit Lichtsensor.  
+9. Sketch hochladen.  
+
+  
+Besitzter eines alten Bausatzes brauchen nichts 
   
 ### Firmware flashen
   
