@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2020
 
+* **11.07.2020** Die Workshops für die Bausatz-Nokolinos sind am **23.07.2020** und **09.08.2020**.  
 * **27.06.2020** Alte V2.1 Bausätze von den Maker Faires 2018 werden wieder unterstützt.  
 * **25.06.2020** Der Spielwerkmodus wurde verbessert und das Wiki angepasst.  
 * **23.06.2020** Der Bausatz ist im heise shop erhältlich!  
