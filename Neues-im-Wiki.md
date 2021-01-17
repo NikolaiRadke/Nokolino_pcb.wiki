@@ -2,9 +2,12 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino_pcb/blob/master/NEWS.md)  
 
+## 2021
+  
+* **17.01.2020** Version V3.2 mit neuem MP3-Modul ist fertig und wird demnächst in das Wiki integriert.  
+
 ## 2020
 
-* **17.01.2020** Version V3.2 mit neuem MP3-Modul ist fertig und wird demnächst in das Wiki integriert.  
 * **11.07.2020** Die Workshops für die Bausatz-Nokolinos sind am **23.07.2020** und **09.08.2020**.  
 * **27.06.2020** Alte V2.1 Bausätze von den Maker Faires 2018 werden wieder unterstützt.  
 * **25.06.2020** Der Spielwerkmodus wurde verbessert und das Wiki angepasst.  
