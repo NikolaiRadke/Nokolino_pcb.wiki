@@ -8,7 +8,7 @@ Stand: 16.03.2021 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_pcb
   
 So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu Noko ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
 
-Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.  Wird eine andere Anzahl an Dateien, als ein Sprachset (80 oder 164) hat, über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.  Wird eine andere Anzahl an Dateien, als ein Sprachset (80 oder 164) hat, über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
 ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
 ### Voraussetzungen  
