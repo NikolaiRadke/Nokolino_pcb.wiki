@@ -4,7 +4,8 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2021
   
-* **17.01.2020** Version V3.2 mit neuem MP3-Modul ist fertig und wird demnächst in das Wiki integriert.  
+* **16.01.2021** Zum Auflöten des Lademoduls eigenen sich hervorragend Lötnägel. Das Wiki wurde ergänzt.  
+* **17.01.2021** Version V3.2 mit neuem MP3-Modul ist fertig und wird demnächst in das Wiki integriert.  
 
 ## 2020
 
