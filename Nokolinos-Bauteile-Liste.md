@@ -28,7 +28,7 @@ Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die 
 **2 Pins**, gewinkelt.  
 **2 Streifen Acrylband**, 6cm.  
 **1 Klebepad** oder etwas Montageband.  
-**6 Lötnägel (optional).  
+**6 Lötnägel** (optional).  
 **1 lötfreier USB-Stecker** (optional).  
 **1 Micro-USB-Schutzabdeckung** (optional).  
 **1 Schrumpfschlauch**, 10mm oder etwas Isolierband (optional).  
