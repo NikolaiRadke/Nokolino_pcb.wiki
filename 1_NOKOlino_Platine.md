@@ -7,7 +7,10 @@ eingesetzt. Die Platinen **V3.0** und **V3.1** unterscheiden sich nur beim MP3-M
 
 Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die Platinen angebracht.
   
-Beim **Lademodul** fehlen jedoch die Beinchen: Die **Lötnägel** in das Modul und dann das Modul auf die Platine aufstecken. Die Nägel können debei etwas zurechtgebogen werden. Anschließend von oben das Modul mit den Nägeln und von unten mit der Platine verlöten. Alternativ einfach etwas Klingeldraht durch die Lötstellen führen und zum Fixieren umbiegen, dann oben und unten anlöten und kürzen. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen.  
+Beim **Lademodul** fehlen jedoch die Beinchen: Die **Lötnägel** in das Modul und dann das Modul auf die Platine aufstecken. Die Nägel können debei etwas zurechtgebogen werden. Anschließend von oben das Modul mit den Nägeln und von unten mit der Platine verlöten. 
+![Lötnägel]((http://www.nikolairadke.de/Nokolino/loetnaegel.png)  
+
+Alternativ einfach etwas Klingeldraht durch die Lötstellen führen und zum Fixieren umbiegen, dann oben und unten anlöten und kürzen. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen.  
 
 Das **JQ8400 Modul** hat nur auf einer Seite Pins und somit stark Schlagseite. Hier kann einfach ein **Klebepad** oder die **obere Platine** zwischen Modul und Platine geklemmt und nach dem Einlöten rausgezogen werden. Das **JQ6500** Modul hat auf beiden Seiten Beine und lässt sich problemlos auflöten.     
   
