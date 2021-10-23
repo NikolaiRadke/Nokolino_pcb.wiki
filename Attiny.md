@@ -104,7 +104,7 @@ Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kan
 ### Hinweise für Linux-Nutzer
 Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
 ``` avrdude: ser_open(): can't open device "/dev/ttyUSB0": Permission denied. ```  
-Das Problem kann behomen werden, indem der eigene User zur dialout-Gruppe hinzugefügt wird. Dazu muss ein Terminal geöffnet und folgendes eingegeben werden:  
+Das Problem kann behoben werden, indem der eigene User zur dialout-Gruppe hinzugefügt wird. Dazu muss ein Terminal geöffnet und folgendes eingegeben werden:  
 ``` sudo usermod -a -G dialout $USERNAME ```.  
 Nun das Passwort eingeben und neu starten. Das Hochladen sollte nun funktionieren.  
 
