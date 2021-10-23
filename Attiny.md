@@ -101,6 +101,14 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
   
+### Hinweise für Linux-Nutzer
+Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
+``` avrdude: ser_open(): can't open device "/dev/ttyUSB0": Permission denied. ```  
+Das Problem kann behomen werden, indem der eigene User zur dialout-Gruppe hinzugefügt wird. Dazu muss ein Terminal geöffnet und folgendes eingegeben werden:  
+``` sudo usermod -a -G dialout $USERNAME ```.  
+Nun das Passwort eingeben und neu starten. Das Hochladen sollte nun funktionieren.  
+
+
 ## Weiter  
   
 Los geht es! Der Lötkolben wird geschwungen und das Lot muss fließen! [Bauanleitung Technik](Nokolino_Technik)
