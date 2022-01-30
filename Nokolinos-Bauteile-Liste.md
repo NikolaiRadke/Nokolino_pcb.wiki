@@ -25,7 +25,6 @@ Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die 
 **4 Tastkappen mit M2-Gewinde**, 3D-geruckt UND  
 **4 M2-Senkkopf-Schrauben**, 6mm (empfohlen).   
 **2 Pins**, gewinkelt.  
-**4 Pins**, gewinkelt.
 **2 Streifen Acrylband**, 6cm.  
 **1 Klebepad** oder etwas Montageband.  
   
@@ -33,6 +32,7 @@ Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die 
 **6 Lötnägel**.  
 **1 lötfreier USB-Stecker** (nur 3.1 und V3.0).  
 **1 5 Pin JST-XH-Buchse.  
+**1 5 Pins, gewinkelt.
 **1 2 Pin JST-XH-Buchse.  
 **1 5 Pin JST-HX Kabel, weiblich-weiblich, 5-10 cm.  
 **1 Micro-USB-Schutzabdeckung**.   
