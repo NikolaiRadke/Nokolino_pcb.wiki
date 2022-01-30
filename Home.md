@@ -14,7 +14,7 @@ Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierig
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. **zwei Stunden**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird Nokolino auch nicht: An Materialkosten fallen weniger als **20€**, allerdings ohne die Platinen.   
     
-Zur Zeit ist ein **komplettes Set** inklusive Werkzeug und Online-Workshop beim **Heise-Verlag** erhältlich: [Maker Faire](https://maker-faire.de/workshops/bauset-workshops/)  
+Zur Zeit ist ein **komplettes V3.1-Set** und ein Online-Workshop beim **Heise-Verlag** erhältlich: [Heise Shhop](https://shop.heise.de/nokolino-bauset) 
   
 Wie man sonst an die Platinen kommt, wird im Wiki erklärt. Wer es nicht abwarten kann, schaut [hier](https://github.com/NikolaiRadke/Nokolino_pcb/wiki/Nokolinos-Module). Bei weiteren Fragen zu den Platinen kann mich der geneigte Monsterbauer gerne kontaktieren.  
   
