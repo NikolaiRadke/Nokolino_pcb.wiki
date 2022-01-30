@@ -25,7 +25,7 @@ Es gibt **drei Möglichkeiten**, an die Platinen zu kommen:
   
 In Deutschland empfehle ich [Aisler](https://aisler.net/Monstermaker). Hier bekommt man hochwertige Platinen etwas teuerer, aber immer noch günstig in etwa drei Tagen. Drei Nokolino-Sätze, also drei obere und drei untere Platinen, kosten inklusive Porto etwa **38€**. Das ist fair!    
   
-**2. Bausatz erwerben**. Das soll in Kürze in begrenztem Umfang möglich sein. Dazu dient aber ein anderes [Repository](https://github.com/NikolaiRadke/Nokolino).  
+**2. Bausatz erwerben**. Das geht im Heise Shop, allerdings mit Version **V3.1**. [Repository](https://github.com/NikolaiRadke/Nokolino).  
   
 **3. Mich fragen**. Ich habe immer ein paar Platinen vorrätig, manchmal auch komplette Bausätze. Das ist aber nicht unbedingt Sinn der Sache, daher bitte zunächst die anderen beiden Punkte versuchen.  
   
