@@ -2,6 +2,10 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino_pcb/blob/master/NEWS.md)  
 
+## 2022  
+
+* **30.01.2022** Das Wiki wird um V3.2 ergänzt. Hard- und Softwareentwicklung sind soweit abgeschlossen. Puh.  
+
 ## 2021
   
 * **16.01.2021** Zum Auflöten des Lademoduls eigenen sich hervorragend Lötnägel. Das Wiki wurde ergänzt.  
