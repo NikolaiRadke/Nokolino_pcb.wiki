@@ -6,7 +6,7 @@ Nokolino benötigt einige Module und elektronische sowie mechanische Teile, die 
 
 ### Platinen
 
-![Platinen](http://www.nikolairadke.de/Nokolino/platinen.jpg)
+![Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen_v32.jpg)
 
 Die Grundlage und Nokolinos Skelett. Auf die **linke Platine** werden die Bauteile verlötet und Kabel befestig. An die Unterseite wird der Akku angebracht. Die **rechte Platine** dient als großer Druckknopf und gleichtzeitig als Halterung für den Lautsprecher. An der Unterseite ist ein Platzhalter für einen optionalen Fototransistor, damit Nokolino seine Klappe hält, wenn es dunkel ist. Das ist aber nicht monstertypisch und deshalb optional. Ätsch.
 
