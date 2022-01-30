@@ -36,7 +36,7 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
   
 ### MP3-Modul DFPlayer für V3.2
 
-![DFPlayer](http://www.nikolairadke.de/NOKOlino_2/dfplayer.png)  
+![DFPlayer](http://www.nikolairadke.de/NOKOlino_2/dfplayer_2.png)  
 Neu!
   
 ### MP3-Modul JQ8400 für V3.1  
