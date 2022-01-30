@@ -34,6 +34,17 @@ Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noc
 
 Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der Nokolino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
   
+### MP3-Modul DFPlayer für V3.2
+
+![DFPlayer](http://www.nikolairadke.de/NOKOlino_2/dfplayer.png)  
+Neu!
+  
+### MP3-Modul JQ8400 für V3.1  
+  
+![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)  
+  
+Da die JQ6500-Module mit 4 MByte rar werden, git es mit dem **JQ8400** eine Alternative. Es ist der Nachfolger und kommt mit etwas weniger Strom und weniger Pins aus. Bespielt wird es wie ein USB-Stick, eine spezielle Software, wie bei seinem Vorgänger, ist nicht erforderlich. Naja, fast. Windows hat natürlich seine Eigenheiten, doch dazu später. Gibt es ab **2€**.    
+
 ### MP3-Modul JQ6500 für V3.0  
   
 ![JQ6500](http://www.nikolairadke.de/NOKOlino_2/mp3modul.png)  
@@ -41,12 +52,6 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
 Wie auch bei Noko verrichtet im Nokolino ein **JQ6500** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. Die verwendete Variante ist mit **32 MBit**, also **4 MByte** ausgestattet, um das Sprachset zu speichern. Es gibt auch Module mit weniger Speicher, also auf die Speichergröße achten! Wer Pech hat und nur eine **16 MBit**-Variante, also mit **2 MByte** zu ergattern, soll nicht verzagen, es gibt in diesem Repository auch reduzierte Sprachsets.  
   
 Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus. Zu haben sind diese einfach anzusteuernden Module ab **2€**.  
-  
-### Oder: MP3-Modul JQ8400 für V3.1  
-  
-![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)  
-  
-Da die JQ6500-Module mit 4 MByte rar werden, git es mit dem **JQ8400** eine Alternative. Es ist der Nachfolger und kommt mit etwas weniger Strom und weniger Pins aus. Bespielt wird es wie ein USB-Stick, eine spezielle Software, wie bei seinem Vorgänger, ist nicht erforderlich. Naja, fast. Windows hat natürlich seine Eigenheiten, doch dazu später. Gibt es ab **2€**.    
   
 ### Lautsprecher
   
