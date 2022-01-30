@@ -10,7 +10,7 @@ Nokolino benötigt einige Module und elektronische sowie mechanische Teile, die 
 
 Die Grundlage und Nokolinos Skelett. Auf die **linke Platine** werden die Bauteile verlötet und Kabel befestig. An die Unterseite wird der Akku angebracht. Die **rechte Platine** dient als großer Druckknopf und gleichtzeitig als Halterung für den Lautsprecher. An der Unterseite ist ein Platzhalter für einen optionalen Fototransistor, damit Nokolino seine Klappe hält, wenn es dunkel ist. Das ist aber nicht monstertypisch und deshalb optional. Ätsch.
 
-Es gibt **zwei Varianten** der **linken Platine**: Eine neue Version **V3.1** für das **JQ8400** Modul und eine ältere **V3.0** für das **JQ6500** Modul. Die Wahl der Platine hängt also von der Verfügbarkeit des MP3-Moduls ab. Prinzipiell rate, sofern nicht noch andere Module vorrätig sind, zur neuen **V3.1** Version.  
+Es gibt **drei Varianten** der **linken Platine**: Eine neue Version **V3.2** für das **DFPlayer** Modul, eine ältere für das **JQ8400** Modul und eine ältere **V3.0** für das **JQ6500** Modul. Die Wahl der Platine hängt also von der Verfügbarkeit des MP3-Moduls ab. Prinzipiell rate, sofern nicht noch andere Module vorrätig sind, zur neuen **V3.2** Version.  
   
 Die **obere Platine** ist bei beiden Varianten gleich.  
   
