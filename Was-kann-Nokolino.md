@@ -28,7 +28,9 @@ Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt w
 
 ### Was kann man also mit ihm machen??
   
-Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen! Nokolino taug aber auch als **Spielwerk**: Einfach ein Lied auf das Modul laden und das Innenleben in ein ausgedientes Stofftier stecken - fertig. Oder anstelle eines Sprachsets ein paar **Grüße** für die Liebsten (oder weniger nette Grüße für die weniger Lieben) aufnehmen - Nokolino spielt sie dann auf Knopfdruck ein MP3 der Reihengfolge nach ab.  
+Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen! Wird bei einem **V3.2** Nokolino beim Einschalten die Bauchtaste gedrückt gehalten, so ist Nokolino ein **Mp3-Player** oder **Spielwerk**. von seiner SD-Karte spielt er nun Dateien ab, die über USB auf die Karte geladen werden können. Da ist reichlich Platz!
+
+Ältere Nokolinos taugen aber auch bedingt als **Spielwerk**: Einfach ein Lied auf das Modul laden und das Innenleben in ein ausgedientes Stofftier stecken - fertig. Oder anstelle eines Sprachsets ein paar **Grüße** für die Liebsten (oder weniger nette Grüße für die weniger Lieben) aufnehmen - Nokolino spielt sie dann auf Knopfdruck ein MP3 der Reihengfolge nach ab.  
 
 ### Anleitung
   
@@ -40,7 +42,6 @@ Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Opti
 * Nokolino ohne Startton  
 * Nokolino mit Fototransistor    
 * Nokolino kabellos  
-* Nokolino nachträglich bespielbar  
   
 ## Weiter geht's
   
