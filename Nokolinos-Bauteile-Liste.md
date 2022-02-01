@@ -27,7 +27,7 @@ Nokolinos Hauptplatine wird mit der oberen Platine an den **Tastern** über die 
 **2 Pins**, gewinkelt.  
 **2 Streifen Acrylband**, 6cm.  
 **1 Klebepad** oder etwas Montageband.  
-**1 microSD-Karte**, einfache Ausführungen reichen. Größe beliebig.  
+**1 microSD-Karte**, (V3.2) einfache Ausführungen reichen. Größe beliebig.  
   
 **Optional**  
 * **6 Lötnägel**.  
