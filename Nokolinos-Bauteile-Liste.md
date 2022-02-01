@@ -5,7 +5,7 @@
 * ATiny85 oder ATtiny45  
 * MP3-Modul (DFPlayer, JQ8400 oder JQ6500)
 * Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
-* Akku 1000mAh, 48x30x9mm
+* Akku 1000mAh oder 1200mAh, 48mm breit
 * Lademodul TP4056-Protect  
 * Micro-USB-Buchsenplatine  
 * Hauptplatine V3.2, V3.1 oder V3.0 
