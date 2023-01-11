@@ -42,7 +42,15 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
 ### MP3-Modul DFPlayer für V3.2
 
 ![DFPlayer](http://www.nikolairadke.de/NOKOlino_2/dfplayer_2.png)  
-Neu!
+  
+Ein mittlerweile sehr verbreitetes Modul, das z.B. im Tonuino verwendet wird. Es hat eine SD-Karte und somit deutlich mehr Speicher (bis 32GB) als die anderen Module. V3.2 bietet den Soundbox-Modus, um eigene Hörspiele oder Lieder zu spielen, da braucht es mehr Speicher, als die anderen beiden Module liefern können. Zudem kann der USB-Port des Nokolinos direkt mit den Modulpins verbunden werden, was fummlige Lötarbeiten spart.  
+  
+Prinzipiell arbeitet es sehr zuverlässig, wenn es nicht leider trotz immer gleichem Namen unterschiedliche Steuerungschips hätte, die natürlich allesamt eigene Befindlichkeiten haben. Die Bezeichnung ist auf dem Chip auf Unterseite des Moduls aufgedruckt:  
+  
+* **YX5200-24SS** Das Originalmodul. Es funktioniert hervorragend. 
+* **JL-AA19HFF851-94** Ältere Version. Es funktioniert ebenso hervorragend.
+* ** GD3200B** Aktuell erhältlich. Es macht leider starke Störgeräusche. Einige Module haben jedoch bessere Verstärker.    
+* ** MH2024K-24SS** Aktuell erhältlich. Allerdings funktioniert der USB-Zugriff in der Version **220920** oder höher.   
   
 ### MP3-Modul JQ8400 für V3.1  
   
