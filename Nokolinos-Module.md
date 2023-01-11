@@ -39,7 +39,7 @@ Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noc
 
 Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der Nokolino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
   
-### MP3-Modul DFPlayer für V3.2
+### MP3-Modul DFPlayer mini für V3.2
 
 ![DFPlayer](http://www.nikolairadke.de/NOKOlino_2/dfplayer_2.png)  
   
