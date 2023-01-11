@@ -2,9 +2,13 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino_pcb/blob/master/NEWS.md)  
 
+## 2023  
+  
+* **11.01.2023** Die Beschreibung des MP3-Moduls DFPlayer mini ist hinzugefügt worden. Eine Anleitung für V3.2-Nokolino im Wiki soll in Kürze folgen.  
+
 ## 2022  
 
-* **30.01.2022** Das Wiki wird um V3.2 ergänzt. Hard- und Softwareentwicklung sind soweit abgeschlossen. Puh.  
+* **30.01.2022** Das Repository wird um V3.2 ergänzt. Hard- und Softwareentwicklung sind soweit abgeschlossen. Puh.  
 
 ## 2021
   
