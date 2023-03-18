@@ -50,7 +50,7 @@ Prinzipiell arbeitet es sehr zuverlässig, wenn es nicht leider trotz immer glei
 * **YX5200-24SS** Das Originalmodul. Es funktioniert hervorragend. 
 * **JL-AA19HFF851-94** Ältere Version. Es funktioniert ebenso hervorragend.
 * **GD3200B** Aktuell erhältlich. Es macht leider starke Störgeräusche. Einige Module haben jedoch bessere Verstärker.    
-* **MH2024K-24SS** Aktuell erhältlich. Allerdings funktioniert der USB-Zugriff in der Version **220920** oder höher.   
+* **MH2024K-24SS** Aktuell erhältlich. Allerdings funktioniert der USB-Zugriff nur in der Version **220920** oder höher.   
   
 Leider ist nur schwer in Erfahrung zu bringen, um welches Modul es sich bei den Anbietern handelt. Erfahrungsgemäß stimmen die Fotos oft nicht mit den tatsächlich verlöteten Chips überein. Sehr lästig.  
   
