@@ -2,20 +2,20 @@
 
 Nokolinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
 
-Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem sei hier geholfen: Der ATtiny lässt sich über seine **ICSP**-Schnittstelle (In-Circuit Serial Programming) mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10µF-Elkos** leicht programmieren.
+Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem sei hier geholfen: Der ATtiny lässt sich mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10µF-Elkos** leicht programmieren.
 
 ### Arduino-IDE vorbereiten  
   
 Zunächst muss die ATtiny-Unterstützung installiert werden.  
   
-1. Unter ``` Datei > Voreinstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
+1. Unter ``` Datei > Einstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
 ``` https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json ```  
   
 2. Mit *OK* bestätigen.  
 3. IDE neu starten.  
-4. Im Menü ``` Werkzeuge > Board > Boardverwalter... ``` den Boardverwalter starten.  
-5. ``` attiny by David A. Mellis ``` auswählen und auf ``` Installieren ``` klicken.  
+4. Im Menü ``` Werkzeuge > Board > Board-Verwaltung... ``` den Boardverwalter starten.  
+5. ``` ATtiny Microcontrollers (1.0.2) ``` suchen und auf ``` Installieren ``` klicken.  
 
 Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
 
